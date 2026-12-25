@@ -8,7 +8,7 @@ The results below hold for infinite-volume $\Phi^4_3$ in the high-temperature ph
 
 | Problem | Result | Manuscript |
 |---|---|---|
-| Factoriality | The local field algebra of every double cone has trivial centre. | [Factoriality, Thm. 1.1][factoriality] |
+| Type of Local Algebras | The local field algebra of every double cone is a factor of type $\mathrm{III}_1$. | [Factoriality, Thm. 1.1][factoriality] |
 | Equivalence of the Hamiltonian and Euclidean Constructions | The vacuum representation obtained from the Hamiltonian is unitarily equivalent to the Osterwalder-Schrader reconstruction of the Euclidean field. | [Equivalence, Cor. 1.3][equivalence] |
 | Essential Self-Adjointness | The Hamiltonian is essentially self-adjoint on both the Wightman domain and the span of Glimm-dressed vectors constructed in the thermodynamic limit.  | [Equivalence, Thms. 1.4 and 1.5][equivalence] |
 | Nonclosability |  Glimm's dressing map from free Fock space to the interacting vacuum space is nonclosable. | [Equivalence, Thm. 1.6][equivalence] |

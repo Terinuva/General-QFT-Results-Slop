@@ -26,7 +26,7 @@
     \newcommand{\institute}[1]{}
 \fi
 \usepackage[hidelinks]{hyperref}
-\hypersetup{pdftitle={Factoriality of Double-Cone Algebras in the Three-Dimensional Scalar Field Theory}}
+\hypersetup{pdftitle={Type III1 Double-Cone Algebras in the Three-Dimensional Scalar Field Theory}}
 \setlength{\parskip}{0.6em}
 \emergencystretch=3em
 \numberwithin{equation}{section}
@@ -48,7 +48,7 @@
 \DeclareMathOperator{\supp}{supp}
 \DeclarePairedDelimiter{\norm}{\lVert}{\rVert}
 \DeclarePairedDelimiter{\abs}{\lvert}{\rvert}
-\title{Factoriality of Double-Cone Algebras in the $\phim$ Model}
+\title{Type $\mathrm{III}_1$ Double-Cone Algebras in the $\phim$ Model}
 \author{}
 \institute{}
 \date{}
@@ -56,7 +56,7 @@
 \maketitle
 
 \begin{abstract}
-We prove that the local field algebra of every double cone is a factor in the massive, one-component $\phim$ model obtained from periodic lattices with uniformly bounded susceptibility. We estimate the error made in predicting a positive-time observable from the field on a plane when a strip of width $d$ about a circle is omitted. The error in $L^2$ is of order at most $d$. This follows from a bound on the two-point function one lattice spacing from a Dirichlet boundary and a comparison with the error for a linear observable. We pass to the limit by adding white noise to the observations on the plane. The same argument gives the Markov property across the plane. To prove factoriality we use the interval of real times for which the observed fields commute with a central projection.
+We prove that the local field algebra of every double cone is a factor of type $\mathrm{III}_1$ in the massive, one-component $\phim$ model obtained from periodic lattices with uniformly bounded susceptibility. We estimate the error made in predicting a positive-time observable from the field on a plane when a strip of width $d$ about a circle is omitted. The error in $L^2$ is of order at most $d$. This follows from a bound on the two-point function one lattice spacing from a Dirichlet boundary and a comparison with the error for a linear observable. We pass to the limit by adding white noise to the observations on the plane. The same argument gives the Markov property across the plane. To prove factoriality we use the interval of real times for which the observed fields commute with a central projection. To determine the type we average bounded functions of the field over boosts near a boundary point. The massless limit of the two-point function lets us prescribe every positive ratio in Fredenhagen's modular criterion.
 \end{abstract}
 
 \section{Introduction}
@@ -86,10 +86,10 @@ With $S(x)=\E\varphi_0\varphi_x$ we assume, along the sequence under considerati
 \begin{equation}\label{eq:sus}
     \chi_*=\sup_{a,L}\int_\Lambda S(x)\,\dd x<\infty\;.
 \end{equation}
-We always take $a\to0$ and $L\to\infty$. By a limit we mean convergence in law against compactly supported smooth tests. We use the Osterwalder--Schrader reconstruction \cite{OS} for a Euclidean invariant limit satisfying the reconstruction axioms.
+We always take $a\to0$ and $L\to\infty$. By a limit we mean convergence in law against compactly supported smooth tests. We use the Osterwalder--Schrader reconstruction \cite{OS} for a Euclidean invariant limit satisfying the reconstruction axiomata.
 
 \begin{theorem}\label{thm:main}
-    For every such limit of \eqref{eq:law} satisfying \eqref{eq:mass} and \eqref{eq:sus}, and every double cone $O$ of positive finite radius,
+    For every such limit of \eqref{eq:law} satisfying \eqref{eq:mass} and \eqref{eq:sus}, and every double cone $O$ of positive finite radius, the full local field algebra $\M(O)$ is a factor of type $\mathrm{III}_1$. In particular,
     \[
         \M(O)\cap\M(O)'=\C\id\;.
     \]
@@ -99,7 +99,9 @@ Let us specify one family to which the theorem applies. In the notation of \cite
 
 At weak coupling the construction of a relativistic theory and the mass gap go back to Feldman and Osterwalder \cite{FO} and Magnen and S\'en\'eor \cite{MS}. The lattice estimates we use originate in the work of Brydges, Fr\"ohlich, and Sokal \cite{BFS,BFS2}. Their lattice construction left rotation invariance open, a question subsequently studied by Watanabe \cite{Wat}. For the uniform bound \eqref{eq:sus} at small coupling and positive mass see also \cite[Proposition~4.2]{BD}. The parameter identification above allows us to work throughout with one family of periodic measures. In particular, no comparison of the local algebras of two ultraviolet constructions is required.
 
-\subsection{An Estimate on a Plane}
+The proof of factoriality below uses the prediction estimate of Sections~\ref{sec:wall}--\ref{sec:coupling} and the localisation result of Section~\ref{sec:local}. Section~\ref{sec:type} determines the type. The short-distance input there is the uniform comparison with the free covariance in \eqref{eq:periodic}, together with the fourth moment bound from Section~\ref{sec:local}.
+
+\subsection{An Estimate on a Plane}\label{sec:plane-prediction}
 
 Write $(z,x)\in\R\times\R^2$ for Euclidean coordinates and $\theta$ for reflection in $z=0$. The vacuum vector and Hamiltonian are denoted by $\Omega$ and $H$. For a real bounded smooth function $F$ of finitely many field integrals supported strictly in $z>0$, write $[F]$ for its vector in the physical Hilbert space $\HH$, so that $\|[F]\|^2=\E[F\theta F]$. We take smooth compactly supported tests and bounded first derivatives of the function of the integrals. Such vectors are total after complexification, and translating the tests by $s>0$ in the positive time direction acts on them by $e^{-sH}$.
 
@@ -119,7 +121,7 @@ let $P_d$ be the orthogonal projection onto $J L^2(\A_d,\pi)$.
 
 In particular $J$ is onto. Since $J^*[F]=\E[F\mid X]$, polarisation gives conditional independence of the positive and negative half-spaces given the field on the plane. We shall obtain both assertions by proving \eqref{eq:prediction} before identifying $\HH$ with $L^2(\pi)$. In Section~\ref{sec:local} we show that in this identification the bounded functions of $X(f)$ belong to the field algebra of every double cone containing $\{0\}\times\supp f$.
 
-\begin{proof}[Proof of Theorem~\ref{thm:main} given Proposition~\ref{prop:prediction} and the time-zero localisation]
+\begin{proof}[Factoriality in Theorem~\ref{thm:main} Given Propositions~\ref{prop:prediction} and~\ref{prop:local}]
     By covariance it suffices to consider $O=D(B)$. Let $P$ be a central projection in $\M(O)$. For every bounded real $\A_d$-measurable multiplier $A$ one has
     \[
         [P,e^{itH}Ae^{-itH}]=0\,,\qquad |t|<d/2\;.
@@ -151,7 +153,7 @@ In particular $J$ is onto. Since $J^*[F]=\E[F\mid X]$, polarisation gives condit
 
 Why should the error in Proposition~\ref{prop:prediction} be of order $d$? The area of the strip is of order $d$, and a measurement on it can be moved a distance of order $d$ to a place where we know the field. To use both observations we first have to compare a nonlinear conditional expectation to a linear measurement whose coefficients stay bounded as the mesh tends to zero.
 
-\section{The Field Near a Dirichlet Boundary}\label{sec:wall}
+\section{The Field near a Dirichlet Boundary}\label{sec:wall}
 
 Taking the first Euclidean coordinate $z$ as time, we denote the row at $z=ja$ by $X_j$ and put $n=L/a$. Conditional on $X_0,X_n$ the two open halves are independent and have the same law after reflection. For a function $F$ of the first half the dependence of its conditional expectation on the value of $X_0$ comes entirely from the bonds joining $X_0$ to $X_1$. In the row scalar product these have coefficient $a^{-1}$. We will therefore need a bound of order $a$ on the response at the first interior layer.
 
@@ -386,7 +388,7 @@ We emphasise that $Z_a$ may depend on all the coordinates of $W_a$. When proving
     At fixed $k$ the observation densities and their versions weighted by $G$ converge locally uniformly by Gaussian convolution and joint weak convergence. The limiting density is strictly positive. Integrating the square of the weighted density divided by the density gives convergence of the regression norm, since the integrand is bounded by the density and the laws are tight. Martingale convergence on the limiting basis identifies the limit as the full continuum regression norm. This identifies the limit along every extracted subsequence.
 \end{proof}
 
-\begin{proof}[Proof of Proposition~\ref{prop:prediction} given Lemma~\ref{lem:coupling}]
+\begin{proof}[Proof of Proposition~\ref{prop:prediction} Given Lemma~\ref{lem:coupling}]
     To construct $J$ we apply bounded continuous functions to averages over thin layers at positive times and pass to the limit by \eqref{eq:increment}. Reflection in the plane gives their limiting scalar products in $L^2(\pi)$ and identifies $J^*[F]$ with $\E[F\mid X]$.
 
     At fixed $d,R,D,t$ the left side of \eqref{eq:lattice} passes to the limit by Lemma~\ref{lem:noise} and reflection, since the two conditional means of $F$ and $\theta F$ agree. The right side involves no lattice-dependent random variables. Now let $t\to\infty$. We recover every finite list of measurements of $X|_D$ in probability by dividing the noisy readings by $\sqrt t$. Approximation by bounded continuous cylinders gives the lower bound on the limiting regression norm, and conditioning on the exact row gives the upper bound since the added noise is independent. Thus the square of the limiting left side is
@@ -572,7 +574,146 @@ Indeed this is the scalar product identity for $[F]$ and $[\theta G]$ for cylind
     For small $\epsilon$ the smears have support in $O$. Strong resolvent convergence on the core puts the resolvents of $x_f$ in $\M(O)$, and hence all its bounded Borel functions.
 \end{proof}
 
-This supplies the time-zero localisation used in the proof of Theorem~\ref{thm:main}.
+\section{The Type of the Local Factors}\label{sec:type}
+
+We finish the proof of Theorem~\ref{thm:main}. The argument uses the short-distance behaviour of the two-point function and a fourth moment bound on a single row. We construct bounded operators near a point of the spatial boundary of the double cone, with one operator on either side. The ratio of the two vacuum amplitudes can be prescribed by averaging Lorentz boosts.
+
+\subsection{The Modular Criterion and Point Localisation}
+
+We use Fredenhagen's criterion \cite{Fre} in the form quoted in the proof of \cite[Proposition~6.4]{BV}. Let $\mathcal N$ be a factor with cyclic separating unit vector $\Omega$. For each $r>0$ and $\epsilon>0$ it suffices to find bounded nets $A_\iota\in\mathcal N$, $B_\iota\in\mathcal N'$ with
+\begin{equation}\label{eq:type-test}
+ \|A_\iota\Omega\|\ge1,\qquad
+ \|(A_\iota^*-rB_\iota)\Omega\|<\epsilon,\qquad
+ \|(B_\iota^*-rA_\iota)\Omega\|<\epsilon ,
+\end{equation}
+such that $A_\iota^*A_\iota$, $B_\iota^*B_\iota$ and $B_\iota A_\iota$ converge weakly to scalar multiples of $\id$. The conclusion is type $\mathrm{III}_1$. The parameter in \cite{BV} is $\vartheta=r^2$. We use only this operator-algebraic criterion.
+
+Take $\mathcal N=\M(O)$. The Reeh--Schlieder theorem for the reconstructed Wightman field gives cyclicity in each double cone. Indeed the closed span of the local algebra applied to $\Omega$ contains the local polynomial vectors, by successive spectral truncation of the smeared fields. Locality and cyclicity in a double cone spacelike to $O$ give separation.
+
+\begin{lemma}\label{lem:point}
+At each spacetime point $p$ one has
+\[
+                   \bigcap_{D\ni p}\M(D)=\C\id ,
+\]
+where $D$ runs over double cones containing $p$ in their interior.
+\end{lemma}
+\begin{proof}
+By translation take $p=(0,0)$ and choose a disk $B$ with $0\in\partial B$. Let $P$ be a projection in the intersection. A test supported in $U_d$ has spatial support at distance at least $d$ from the origin. Partition it into tests supported in disks of radius $d/8$ centred at points of its support. At time $|t|<d/2$ the causal completion of each translated disk is spacelike to the double cone of radius $d/8$ about $p$. By Proposition~\ref{prop:local}, time translation and locality, $P$ commutes with all spectral projections of each translated smear. The smears at this common time strongly commute, so the assertion passes to their sum. Hence
+\[
+        [P,e^{itH}Ae^{-itH}]=0\qquad
+              (A\in L^\infty(\A_d,\pi),\ |t|<d/2).
+\]
+This commutation relation was the sole use of centrality in the factoriality argument of Section~\ref{sec:plane-prediction}. At $t=0$ the observed algebras generate the full multiplication algebra by \eqref{eq:prediction}, so $P$ is itself a multiplier. The reflection estimate \eqref{eq:analytic} and the telescoping sum using \eqref{eq:prediction} then give $P\Omega\in\ker H$. Vacuum uniqueness makes $P$ scalar. The assertion follows by spectral projections.
+\end{proof}
+
+In particular a bounded family of operators localised in double cones shrinking to $p$ has only scalar weak operator cluster points. For finitely many such families we may take a common subnet by weak operator compactness. This will give the three weak limits required in \eqref{eq:type-test}.
+
+\subsection{The Spectral Measure at Short Distances}
+
+Write $S_\infty$ for the continuum Euclidean two-point kernel. The estimate \eqref{eq:periodic} gives, in the sense of distributions,
+\begin{equation}\label{eq:short-two}
+      S_\infty(y)=\frac{e^{-m|y|}}{4\pi |y|}+R(y),
+                       \qquad R\in L^\infty(\R^3).
+\end{equation}
+Indeed the two-point functions pass to the limit on tests by the pairing bound of Section~\ref{sec:local} and uniform second moments from \eqref{eq:infrared}. The same pairing argument applies to bulk smears. The free kernel converges by Fourier summation, and the uniform bound on $S-C$ passes to the limit by testing against $L^1$ functions of compact support, first smooth ones.
+
+The scalar K\"all\'en--Lehmann representation (see \cite[Theorem IX.34]{RS} for the mass-shell argument) supplies a positive spectral measure $\rho$ in the mass variable $M_0\ge0$. The field is centred by sign symmetry and the vacuum is unique, so the atom at zero energy and momentum is absent. For positive Euclidean time separation the representation reads
+\[
+       S_\infty(y)=\frac1{4\pi |y|}
+                       \int_0^\infty e^{-M_0 |y|}\,\dd\rho(M_0).
+\]
+Here we use the usual mass-shell normalisation $\dd^2q/((2\pi)^2\,2\sqrt{|q|^2+M_0^2})$. The formula follows by disintegrating the positive Lorentz-invariant two-point measure on the forward cone into these orbit measures and continuing the time separation to the Euclidean half-line. The free Euclidean kernel in three dimensions gives the displayed integrand. Multiplying \eqref{eq:short-two} by $4\pi |y|$ and taking $|y|\downarrow0$ through radii of equality gives by monotone convergence
+\begin{equation}\label{eq:spectral-weight}
+                          \rho([0,\infty))=1 .
+\end{equation}
+
+By covariance we may take $O=D(B)$ with $B$ of radius $R_0$ and centre $(R_0,0)$. The origin is on its spatial boundary. Take a nonzero real nonnegative $f\in\test(\R^2)$ supported in $x_1>0$, put $g(x_1,x_2)=f(-x_1,x_2)$ and write
+\[
+        h_\delta(x)=\delta^{-3/2}h(x/\delta),\qquad
+        X_\delta(h)=x_{h_\delta}\qquad(h=f,g).
+\]
+For the row we can use \eqref{eq:periodic} directly at zero time. The free row converges by \eqref{eq:freeperiod}, and the error in the variance is bounded by $C\|h_\delta\|_1^2=C\delta\|h\|_1^2$. Hence
+\[
+ \|X_\delta(h)\Omega\|^2
+   =\int_{\R^2\times\R^2}h(x)h(y)
+       \frac{e^{-m\delta|x-y|}}{4\pi|x-y|}\,\dd x\,\dd y+O_h(\delta).
+\]
+The integral is uniformly bounded since $|x|^{-1}$ is locally integrable in two dimensions. The fourth moment pairing bound therefore gives
+\begin{equation}\label{eq:clip-four}
+   \sup_{0<\delta\le1}\|X_\delta(h)^2\Omega\|<\infty,\qquad
+   \|(X_\delta(h)-T_M(X_\delta(h)))\Omega\|
+                         \le M^{-1}\|X_\delta(h)^2\Omega\|,
+\end{equation}
+where $T_M(u)=\max(-M,\min(u,M))$.
+
+Let $U(s)$ implement the boost of rapidity $s$ in the $x_1$ direction, with $(t,x_1)$ sent to $(t\cosh s+x_1\sinh s,x_1\cosh s+t\sinh s)$. We compute joint scalar products of $U(s)X_\delta(h)\Omega$ using the two-point representation. With $\widehat h(q)=\int e^{-iq\cdot x}h(x)\,\dd x$, the unboosted wave function on a mass shell is $\delta^{1/2}\widehat h(\delta q)$. This follows also by applying a time approximate identity as in Proposition~\ref{prop:local}. In the spectral norm dominated convergence is justified by \eqref{eq:spectral-weight} and integrability of $|\widehat h_\delta(q)|^2/|q|$ in two spatial dimensions.
+
+Set $k=\delta q_2$ and $\delta q_1=\sqrt{k^2+\delta^2M_0^2}\sinh u$. Absorbing the factor $\delta^{1/2}$ into the change of measure, the vectors are represented in
+\[
+       L^2\left(\dd\rho(M_0)\,\frac{\dd u\,\dd k}{2(2\pi)^2}\right)
+\]
+by the functions
+\[
+       \widehat h\big(\sqrt{k^2+\delta^2M_0^2}\sinh(u-s),k\big).
+\]
+Indeed the inverse boost subtracts $s$ from the rapidity, and $\dd q_1/\sqrt{|q|^2+M_0^2}=\dd u$. For fixed $s$ these functions are bounded by $C_N(1+|k|\cosh(u-s))^{-N}$ for every $N$. The square of this bound is integrable for $N\ge1$, since integration over $k$ gives a multiple of $1/\cosh(u-s)$. Thus all the scalar products tend to those of
+\begin{equation}\label{eq:boost-limit}
+       F_h(u-s,k),\qquad F_h(u,k)=\widehat h(|k|\sinh u,k)
+       \quad\text{in }L^2\left(\frac{\dd u\,\dd k}{2(2\pi)^2}\right).
+\end{equation}
+The conclusion also holds for boost averages against fixed integrable functions of $s$, by the uniform norm bound and dominated convergence.
+
+\subsection{Choosing the Ratio by Boost Averaging}
+
+Write $F=F_f$, $G=F_g$, and take the unitary Fourier transform in $u$ with phase $e^{-iqu}$, denoted by a tilde. We claim
+\begin{equation}\label{eq:rapidity}
+       \widetilde G(q,k)=e^{\pi q}\widetilde F(q,k)
+                      =\overline{\widetilde F(-q,-k)} .
+\end{equation}
+The last equality follows from reality and spatial reflection. For the first fix $k\ne0$ and continue $F$ to $u-iv$ for $0\le v\le\pi$. The first argument of $\widehat f$ has imaginary part $-|k|\cosh u\sin v\le0$. Since $x_1>0$ on the support, integration by parts in $x_1$ gives rapid decay as $|u|\to\infty$, uniformly on this strip. More explicitly, for each $N$ the bound is $C_N(|k|\,|\sinh(u-iv)|)^{-N}$ when the denominator is large. On the lower boundary $F(u-i\pi,k)=G(u,k)$. Shifting the integration contour there yields
+\[
+  \widetilde F(q,k)
+  =(2\pi)^{-1/2}\int_{\R}e^{-iq(u-i\pi)}F(u-i\pi,k)\,\dd u
+  =e^{-\pi q}\widetilde G(q,k),
+\]
+which proves \eqref{eq:rapidity}.
+
+Every nonempty open interval in $q$ carries positive $\widetilde F$ norm. Indeed $F(0,k)=\widehat f(0,k)$ is nonzero for all sufficiently small $|k|$ since $\int f>0$. For each such $k\ne0$ the decay just proved for every $N$ makes $\widetilde F(\cdot,k)$ entire, and it cannot vanish throughout an interval.
+
+For a complex integrable function $b$ write $b*F$ for convolution in the $u$ variable and set
+\[
+                 \xi=b*F,\qquad \eta=\bar b*G .
+\]
+Fix $r,\epsilon>0$ and choose an open bounded interval about $\pi^{-1}\log r$ on which $|e^{\pi q}-r|<\epsilon/16$. Choose $b$ whose Fourier transform is a nonzero smooth function compactly supported there. The preceding observation lets us normalise $\|\xi\|=2$. By \eqref{eq:rapidity} the Fourier transform of $b*G-r\xi$ is $(e^{\pi q}-r)\widetilde\xi(q,k)$. Plancherel gives
+\[
+       \|b*G-r\xi\|<\epsilon/8,\qquad
+       \|\bar b*F-r\eta\|=\|b*G-r\xi\|.
+\]
+Indeed the antiunitary involution $J_0 v(u,k)=\overline{v(u,-k)}$ exchanges $F$ and $G$ and takes $b*G-r\xi$ to $\bar b*F-r\eta$. We need a bounded range of rapidities to fit both families of fields into shrinking regions. Put $b_T(s)=b(s)\chi(s/T)$ with $\chi\in\test(\R)$ equal to one on $[-1,1]$. Since $\|(b-b_T)*F\|\le\|b-b_T\|_1\|F\|$ and likewise for $G$, taking $T$ sufficiently large leaves $\|\xi\|>7/4$ and both errors below $\epsilon/4$ for the new averages. We henceforth write $b$ for this compactly supported function and $\xi,\eta$ for the corresponding averages.
+
+\subsection{Localisation at the Boundary}
+
+\begin{proof}[Completion of the Proof of Theorem~\ref{thm:main}]
+With $r,\epsilon,b$ fixed as above, define the bounded operators
+\begin{align*}
+ A_\delta&=\int b(s)U(s)T_M(X_\delta(f))U(s)^*\,\dd s,\\
+ B_\delta&=\int \overline{b(s)}U(s)T_M(X_\delta(g))U(s)^*\,\dd s .
+\end{align*}
+These strong integrals have norm at most $M\|b\|_1$ since the boosted bounded operators depend strongly continuously on $s$. We first choose $M$ and then send $\delta$ to zero. On the vacuum, omitting the truncations in the four vector integrals for $A_\delta,B_\delta,A_\delta^*,B_\delta^*$ gives, by \eqref{eq:boost-limit}, limiting Gram matrices equal to those of
+\[
+                  \xi,\qquad \eta,\qquad \bar b*F,\qquad b*G ,
+\]
+respectively. By \eqref{eq:clip-four}, the truncation changes each vector by at most $C_f\|b\|_1/M$ uniformly in $\delta$. Choose $M$ so this is smaller than $\min(1/4,\epsilon/(4(1+r)))$. For all sufficiently small $\delta$ the three inequalities \eqref{eq:type-test} follow.
+
+It remains to check the locations of the operators. For $x\in\supp f$ and $s\in\supp b$ write $(t,y_1,y_2)=(x_1\sinh s,x_1\cosh s,x_2)$. Then $y_1-|t|=x_1e^{-|s|}$ has a strictly positive uniform lower bound. Hence
+\[
+  |\delta t|+|(\delta y_1,\delta y_2)-(R_0,0)|
+           =R_0-\delta(y_1-|t|)+O(\delta^2)<R_0
+\]
+for small $\delta$. The boosted right supports lie in $O$. The boosted left supports satisfy $y_1<-|t|$ and are spacelike to $O$, which is contained in $x_1>|t|$. For each boost the compact original row support can be covered by small double cones whose boosted closures lie in the desired region. A partition of unity, commutation of the row multipliers and Proposition~\ref{prop:local} therefore give $A_\delta\in\M(O)$ and $B_\delta\in\M(O)'$ by covariance and locality.
+
+Both sets of boosted supports lie in a common double cone about the origin of radius $C_{b,f}\delta$, enlarging the constant to include small neighbourhoods of the supports. Thus the three products in the criterion are uniformly bounded and belong to this shrinking algebra. By Lemma~\ref{lem:point} they converge along a common subnet to scalar multiples of $\id$. Since $r>0$ and $\epsilon>0$ were arbitrary, the criterion proves that $\M(O)$ is a factor of type $\mathrm{III}_1$.
+\end{proof}
 
 \begin{thebibliography}{99}
 
@@ -631,6 +772,22 @@ The $(\phi^4)_2$ field theory as a classical Ising model.
 H.~Watanabe.
 \href{https://doi.org/10.1007/BF01023477}{Block spin approach to $\phi^4_3$ field theory}.
 \emph{J. Stat. Phys.} \textbf{54} (1989), 171--190.
+
+\bibitem{Fre}
+K.~Fredenhagen.
+\href{https://doi.org/10.1007/BF01206179}{On the modular structure of local algebras of observables}.
+\emph{Commun. Math. Phys.} \textbf{97} (1985), 79--89.
+
+\bibitem{BV}
+D.~Buchholz and R.~Verch.
+\href{https://doi.org/10.1142/S0129055X9500044X}{Scaling algebras and renormalization group in algebraic quantum field theory}.
+\emph{Rev. Math. Phys.} \textbf{7} (1995), 1195--1240.
+Numbering as in \href{https://arxiv.org/abs/hep-th/9501063}{arXiv:hep-th/9501063}.
+
+\bibitem{RS}
+M.~Reed and B.~Simon.
+\emph{Methods of Modern Mathematical Physics II. Fourier Analysis, Self-Adjointness}.
+Academic Press, 1975.
 
 \end{thebibliography}
 \end{document}

@@ -7,7 +7,7 @@
 \AddToHook{cmd/section/before}{\Needspace{14\baselineskip}}
 \AddToHook{cmd/subsection/before}{\Needspace{7\baselineskip}}
 \AddToHook{cmd/subsubsection/before}{\Needspace{5\baselineskip}}
-\hypersetup{pdftitle={Unitary equivalence and essential self-adjointness for the Phi4\string_3 Hamiltonian in finite and infinite volume}}
+\hypersetup{pdftitle={Unitary Equivalence and Essential Self-Adjointness for the Phi4\string_3 Hamiltonian in Finite and Infinite Volume}}
 \setlength{\parskip}{.36em}
 \setlength{\parindent}{0pt}
 \emergencystretch=3em
@@ -48,7 +48,7 @@
 
 \newcommand{\pbound}{\mathop{\lesssim}\limits_{\rm log}}
 \newcommand{\wick}[1]{:\!#1\!:}
-\title{Unitary equivalence and essential self-adjointness\\ for $\phim$ in finite and infinite volume}
+\title{Unitary Equivalence and Essential Self-Adjointness\\ for $\phim$ in Finite and Infinite Volume}
 \author{Research draft}
 \date{}
 \begin{document}
@@ -64,7 +64,7 @@ In the regime of bounded lattice susceptibility the equivalence extends to infin
 {\setlength{\parskip}{0pt}\tableofcontents}
 \clearpage
 
-\section{Main results}\label{sec:statement}
+\section{Main Results}\label{sec:statement}
 
 The Hamiltonian construction of the real scalar $\phim$ field starts with dressed finite-particle vectors and a limiting energy form. The Euclidean construction starts with a probability law on fields and reconstructs the generator of time translations. We first identify these two Hamiltonians on a spatial torus and determine an operator core. In the infinite-volume vacuum representation we obtain two cores by different constructions.
 
@@ -84,11 +84,11 @@ Theorem~\ref{thm:nonclosable} & Nonclosability of the dressing map & Section~\re
 \end{tabular*}
 \end{center}
 
-\subsection{The two periodic constructions}
+\subsection{The Two Periodic Constructions}
 
 For the comparison proposed in \cite[Section 1.5(iii)]{BG} take $S=\R^2/L\Z^2$, $L>0$, free squared mass one and interaction density $\lambda\varphi^4/4$. Theorems~\ref{thm:main} and~\ref{thm:esa} hold for every $\lambda>0$ and $\mu\in\R$. The restriction $\mu>\mu_c(\lambda)$ enters in infinite volume.
 
-\emph{Hamiltonian construction.}
+\emph{Hamiltonian Construction.}
 Let $\cF_j$ be the free Bose Fock space on the modes $|p|<2^j$ of $S$. The cutoff Hamiltonian $H_j$ in \eqref{eq:H} includes a mass subtraction and a scalar counterterm. We use the periodic version of the domain of \cite[(5.5)]{EO}, with the dyadic shells and truncation degrees $f(i)=2^i$, $g(i)=i$ used there to describe Glimm's construction \cite{G}. The estimates below are proved for sums on the torus. The operator bounds in \cite{EO} concern an interaction with a space cutoff on the plane.
 
 A label $u$ consists of a finite-particle vector of finite momentum support and two starting indices. Write $T_j u$ for its dressing in \eqref{eq:dressing}. On the span of these labels take
@@ -98,7 +98,7 @@ A label $u$ consists of a finite-particle vector of finite momentum support and 
 \end{equation}
 We complete the quotient by the null space of $(\cdot,\cdot)_{\rm G}$. The problem is to identify the closure of $q_{\rm G}$ on this Hilbert space, including its domain.
 
-\emph{Euclidean construction.}
+\emph{Euclidean Construction.}
 Take Euclidean time $z$ on a circle of length $\beta$ and approximate $(\R/\beta\Z)\times S$ by nearest-neighbour lattices, using cell volume as the integration weight. For a rectangular mesh with steps $b,a,a$ use $G_{b,a}=(-\Delta_{b,a}+1)^{-1}$ on the infinite time lattice times the spatial torus and put $c_{b,a}=G_{b,a}(0)$, $d_{b,a}=\int G_{b,a}^3$. The density has action
 \begin{equation}\label{eq:eucl}
  \int\left(\tfrac12|\nabla_{b,a}\varphi|^2+
@@ -108,9 +108,9 @@ Take Euclidean time $z$ on a circle of length $\beta$ and approximate $(\R/\beta
 We first let $b\downarrow0$ at fixed spatial mesh, then let $a\downarrow0$ at fixed periods and finally send $\beta\to\infty$. Section~\ref{sec:regularisation} gives the comparison with a cubic mesh for commensurable periods and with smooth Fourier cutoffs in all three directions. Equations \eqref{eq:finite-b} and \eqref{eq:shift} specify the changes of finite mass for a time-circle covariance and an enlarged subtraction radius.
 
 \clearpage
-\subsection{Unitary equivalence and essential self-adjointness on the torus}
+\subsection{Unitary Equivalence and Essential Self-Adjointness on the Torus}
 
-\begin{theorem}[Unitary equivalence on the spatial torus]\label{thm:main}
+\begin{theorem}[Unitary Equivalence on the Spatial Torus]\label{thm:main}
 With these conventions the limits \eqref{eq:two-limits} exist. The form is bounded below and closable on the quotient. Its Friedrichs operator $H_{\rm G}$ has trace class heat operators and a simple lowest eigenvalue $E_{\rm G}$. The three cutoff families of Section~\ref{sec:cutoffs} have convergent eigenvalues and heat traces in the energy convention \eqref{eq:energy}. After the identifications in Corollary~\ref{cor:norm} the heat operators converge in trace norm and the resolvents converge in norm. The joint characteristic functions of the rows on the Euclidean time circle are the normalised heat traces for $H_{\rm G}$ in \eqref{eq:thermalword}. In the infinite-time limit there is a unitary $V$ onto the Osterwalder--Schrader space such that
 \[
  V\Omega_{\rm G}=\Omega_{\rm OS},\qquad
@@ -133,7 +133,7 @@ Fix any $l_0\ge1$. Write $D_lw$ for the limiting vector of $T_k^+w$ with both st
 \]
 Let $\cD_+^{\rm full}$ be the span obtained by allowing the two starting indices and the finite-particle input of finite momentum support to vary independently as in Section~\ref{sec:eo-def}.
 
-\begin{theorem}[Essential self-adjointness on dressed vectors]\label{thm:esa}
+\begin{theorem}[Essential Self-Adjointness on Dressed Vectors]\label{thm:esa}
 The limiting matrix elements \eqref{eq:two-limits} for $T_k^+$ define a symmetric operator $H_+$ on $\cD_+^{\rm full}$. Both $H_+$ and its restriction to $\cD_+$ are essentially self-adjoint, with
 \[
        \overline{H_+|_{\cD_+}}=\overline{H_+}=H_{\rm G},
@@ -144,7 +144,7 @@ The limiting matrix elements \eqref{eq:two-limits} for $T_k^+$ define a symmetri
 The sign and the freedom to vary the starting shell have different effects. By Proposition~\ref{prop:minusdomain} the minus span is a form core and meets $\Dom H_{\rm G}$ only at zero. For the plus sign, bounding the starting index of the outer quartet product gives infinite codimension after graph closure if $3\lambda^2 L^2<1024\pi^3$, and after form closure if $3\lambda^2 L^2<512\pi^3$ (Theorem~\ref{thm:fixed}). These bounds apply only to that restriction of the domain. Hilbert norm density is a separate question, related to the observation in \cite[p.~902]{EO}.
 
 \clearpage
-\subsection{The infinite-volume vacuum and the Wightman domain}
+\subsection{The Infinite-Volume Vacuum and the Wightman Domain}
 
 \begin{corollary}\label{cor:infinite}
 For $\mu>\mu_c(\lambda)$ in the lattice convention of \cite{PW}, taking $L\to\infty$ through dyadic periods in the ground states of Theorem~\ref{thm:main} gives the vacuum representation of the infinite-volume Euclidean construction, in the sense of convergence of vacuum words and the induced unitary on their cyclic spaces.
@@ -158,7 +158,7 @@ Write $V_\infty$ for the unitary of Corollary~\ref{cor:infinite}. In either infi
 \]
 The empty product gives $\Omega$. We use superscripts $\mathrm{dir}$ and $\mathrm{OS}$ to distinguish the two domains.
 
-\begin{theorem}[Essential self-adjointness on the infinite-volume Wightman domain]\label{thm:wightman}
+\begin{theorem}[Essential Self-Adjointness on the Infinite-Volume Wightman Domain]\label{thm:wightman}
 In the regime of Corollary~\ref{cor:infinite}, $V_\infty\cD_{\rm W}^{\rm dir}=\cD_{\rm W}^{\rm OS}$. In either representation the rule
 \begin{equation}\label{eq:wightman-action}
  H_{\rm W} \prod_{j=1}^n A(g_j)\Omega
@@ -177,11 +177,11 @@ defines a symmetric operator preserving $\cD_{\rm W}$. The factors are ordered b
 
 Theorem~\ref{thm:wightman} concerns products of fields smeared in space and time in the limiting vacuum representation. Its proof uses the time-zero representation and energy estimate of \cite[Sections 1 and 5]{local}. It requires no choice of an infinite-volume dressing or of a common domain for the periodic operators.
 
-\subsection{Dressing in infinite volume}
+\subsection{Dressing in Infinite Volume}
 
 To construct a dressed domain in the limiting representation we must also specify how to choose the inputs as the box grows. The number of spatial modes in a fixed momentum band grows with the area, while the truncation degree of its quartet exponential stays fixed. The inputs $w_P$ in \eqref{eq:plane-input} are finite-particle vectors in the free Fock space over $\R^2$, with vacuum $\vacv$. For each cutoff we take the least Rayleigh quotient on a finite span of the plus vectors and solve the linear system \eqref{eq:plane-matrix} on that span. The limits \eqref{eq:plane-pair} specify the Hilbert space and Hamiltonian by their matrix elements.
 
-\begin{theorem}[A dressed core from the thermodynamic limit]\label{thm:plane}
+\begin{theorem}[A Dressed Core from the Thermodynamic Limit]\label{thm:plane}
 Assume $\lambda>0$ and $\mu>\mu_c(\lambda)$ as in Corollary~\ref{cor:infinite}. For the construction \eqref{eq:plane-input}--\eqref{eq:plane-pair}, the limiting inner product is positive definite on the input space. The energy pairing defines a nonnegative essentially self-adjoint operator $H_{\rm Gl,0}$ on the span of the dressed labels $\mathcal G w_P$. There is a unitary $U$ to the direct infinite-volume vacuum representation with
 \[
  U\mathcal G\vacv=\Omega_{\rm dir},\qquad
@@ -199,7 +199,7 @@ The matrix prescription is an extra choice in taking the thermodynamic limit. It
 
 The Hilbert space of Theorem~\ref{thm:plane} is completed in the limiting inner product \eqref{eq:plane-pair}. We now ask what happens if the same input vectors $w_P$ retain their original free norm. Write $F_{\rm f}$ for the free Hamiltonian on the plane and $\cD_{\rm in}$ for the span of the inputs \eqref{eq:plane-input}.
 
-\begin{theorem}[Nonclosability of the infinite-volume dressing]\label{thm:nonclosable}
+\begin{theorem}[Nonclosability of the Infinite-Volume Dressing]\label{thm:nonclosable}
 Under the hypotheses of Theorem~\ref{thm:plane}, the graph of $U\mathcal G$ on $\cD_{\rm in}$ is dense in
 \[
                  \Dom F_{\rm f}\oplus\Dom H_{\rm dir}
@@ -213,7 +213,7 @@ with the respective graph norms. In particular there are $w_n\in\cD_{\rm in}$ su
 Thus the dressing from free Fock space to the interacting vacuum space is nonclosable even when the two spaces are restricted to the Hamiltonian domains with their graph norms.
 \end{theorem}
 
-\subsection{Organisation of the proofs}
+\subsection{Organisation of the Proofs}
 
 Sections~\ref{sec:shells}--\ref{sec:construction} establish the common periodic construction. The comparison of adjacent momentum cutoffs gives a limiting form. The thermal particle-number estimates show that its spectrum exhausts the cutoff heat traces. Summability of the dressing errors then gives the Glimm form core.
 
@@ -221,11 +221,11 @@ The arguments separate at this point. Section~\ref{sec:equivalence} proves simpl
 
 Section~\ref{sec:infinite} removes the spatial period and proves the Wightman core theorem. Section~\ref{sec:plane} constructs the dressed core by taking the ultraviolet limit at each fixed volume before the thermodynamic limit. The separating observable used for single dressings also distinguishes the free and interacting time-zero laws. Their mutual singularity yields Theorem~\ref{thm:nonclosable}.
 
-\section{Cutoff Hamiltonians, dressing and shell estimates}\label{sec:shells}
+\section{Cutoff Hamiltonians, Dressing and Shell Estimates}\label{sec:shells}
 
 We fix the counterterms and the dressed vectors that enter \eqref{eq:two-limits}. For the convergence proof we construct auxiliary isometries between successive cutoffs. Proposition~\ref{prop:shell} gives the estimates on these isometries. Section~\ref{sec:dress} compares them with the prescribed dressing.
 
-\subsection{Fourier and lattice cutoffs}\label{sec:cutoffs}
+\subsection{Fourier and Lattice Cutoffs}\label{sec:cutoffs}
 
 Write $A_S=L^2$, use spatial Lebesgue measure, and put $\Lambda^*=(2\pi/L)\Z^2$. With the parameters of Section~\ref{sec:statement} use Fourier functions $A_S^{-1/2}e^{ikx}$ and write
 \[
@@ -276,7 +276,7 @@ The mass convention has a direct Euclidean description. With
 one has $m_j=t_0+3\lambda^2 d_j$ by integrating the three exponentials. The bare squared mass when all spatial lattice modes are used is
 $\mu-3\lambda c_r+6\lambda^2d_r$. In particular the subtraction uses the infinite time line also when computing a thermal trace. We use the same triple cutoff in \eqref{eq:mass} as at the vertices. This specifies the finite part, which is important if using a differently routed or enlarged momentum cutoff in the subtraction. A different finite quadratic term is included by changing $t_0$. The scalar convention \eqref{eq:energy} fixes the additive constant before ground energy subtraction.
 
-\subsection{The dressing recursion}\label{sec:eo-def}
+\subsection{The Dressing Recursion}\label{sec:eo-def}
 
 The dressing uses the continuum dispersion. We follow \cite[p.~900, (5.1)--(5.3)]{EO} with dyadic shells and truncation degree $i$ on shell $i$, replacing integrals by the torus sums of Section~\ref{sec:cutoffs}. Here $k$ denotes the \emph{index} of the final cutoff, i.e.\ $|p|<2^k$. Put
 \[
@@ -310,11 +310,11 @@ In particular the insertion of $W_i$ into a contraction uses up one of the $i$ a
 
 Equation \eqref{eq:EO} displays the minus sign of \cite[(5.2)]{EO}. We write $T_k^-=T_k$. Replacing $-\Delta[j]$ by $+\Delta[j]$ in its first line defines $T_k^+$. The two dressings share the estimates for the form core because the bounds on the residual pair use its absolute value. The distinction appears when $H_k$ acts on a dressed vector in Section~\ref{sec:graph}.
 
-\subsection{Bounds on the Wick kernels}\label{sec:algebra}
+\subsection{Bounds on the Wick Kernels}\label{sec:algebra}
 
 All estimates apply to either dispersion, including additions across the edge of the Brillouin group. Put $M=2^j$. In the rest of this section, subscripts $l,r'$ denote levels $j,j+1$ respectively. The subscript $h$ on a vertex denotes the difference, for instance $A_h=A_{j+1}-A_j$. Call $M\le |k|<2M$ high and $|k|<M$ low. Write $P$ for the high vacuum projection. If a shell is empty the estimates still apply. In the multiplier family include $\rho$ on every external leg and use the weight $\rho^2 f$ on internal lines. Throughout the shell computations one can abbreviate this weight to $f$, absorbing the signs in a modewise sign change. The estimates need only the upper bound on the weight, except in the momentum shift below. Write $\pbound$ for an inequality up to $C(1+\log M)^C$. The constants in this notation are independent of a further lattice cutoff and of particle number.
 
-\subsubsection{Norms and the triple sum}
+\subsubsection{Norms and the Triple Sum}
 
 For a normal ordered kernel of type $(p,q)$ write $|D|_{\op}$ for the operator norm from the $q$-fold tensor product to the $p$-fold tensor product, including the empty tensor product $\C$. We use unsymmetrised kernels with symmetrisations of norm one. Bounds apply to the kernels with entries replaced by their absolute values, except when explicitly combining terms. On the $n$-particle space the associated Wick operator has norm bounded by
 \begin{equation}\label{eq:wicknorm}
@@ -363,7 +363,7 @@ The first bound follows from \eqref{eq:conv}. For the second, $|k|\ge M/4$ is au
 \end{equation}
 We will also use $|e_{r'}|\pbound M$. The first term is bounded by summing shells, and $\|X_{r'}^{\rm tot}\vacv\|^2\lesssim1+\log M$ by orthogonality.
 
-\subsubsection{Commutators with the four-creation kernel}
+\subsubsection{Commutators with the Four-Creation Kernel}
 
 When describing a sum of Wick monomials of bounded degree, $O_{\log}(M^\alpha)$ means that the sum of their tensor norms is $\pbound M^\alpha$. Restricting the creators and annihilators to the low space, i.e.\ compressing by $P$, preserves these estimates. The notation $[D,G]$ always puts the generator on the right.
 
@@ -420,7 +420,7 @@ To check the second commutators the terms still of order one are pure creations 
 If the slots are split, first fix their momenta and sum over $p$ and the two remaining pairs. This gives at most $C_2 M^{-2}(f*f)(K)\|f*f\|_\infty^2\sum f_p^2$. This handles contraction of all of $X$. Finally the number part of $Q$ puts one extra $f$ on a specified leg of $X$, already estimated. Its two-annihilation part gives a $(3,1)$ term by a mixed norm and a pure pair with coefficient $\pbound M^{-1}$ after removal of the leg factors. This proves the last assertion.
 \end{proof}
 
-\subsection{The three shell rotations}\label{sec:rotation}
+\subsection{The Three Shell Rotations}\label{sec:rotation}
 
 We use three rotations to compare adjacent cutoffs. The first removes the new quartet creation and annihilation terms. The next two account for the vertex with three creators and for the terms left on the old modes. Write $B_s$ for the part of $B_h$ whose one incoming momentum has magnitude at most $\sqrt M$. Set
 \begin{align*}
@@ -439,7 +439,7 @@ We have
 \end{align}
 Indeed the incoming leg of $B_h-B_s$ costs $O(M^{-1/4})$, and the sum of the three created energies in $B_s$ is at least $c M$. For $[F,J]$ the incoming energy contributes at most $C\sup_{|k|\le\sqrt M}\omega_k\sqrt{f_k/M}\lesssim M^{-1/4}$. For $Z$, the low pair kernel after cancellation has coefficient bounded by $C(1+\log M)^C (1+|k|)/M$ times $f_k$ by \eqref{eq:triple-est}. Dividing by $2\omega_k$ gives the claimed bound. For $P D_4 P$ with maximal external magnitude in a dyadic annulus of radius $R\le M$, the tensor norm is $\pbound R/M$ by the two-line entry of the table and \eqref{eq:conv}. For $P D_6 P$ the single internal momentum must be high. The energies of the remaining legs sum to at least $cM$ by the triangle inequality. In particular the two-to-four norm of its $\Gamma$ transform is $\pbound M^{-3/2}$ by the proof of Lemma~\ref{lem:comm}.
 
-\subsubsection{Particle truncation and the section isometries}
+\subsubsection{Particle Truncation and the Section Isometries}
 
 Fix $\de=10^{-5}$, $n_j=\lfloor 2^{\de j}\rfloor$ and
 \[
@@ -473,7 +473,7 @@ Differentiate the moment. The shift bound gives at most $C_p\langle(\cN+1)^{p-1/
 \end{enumerate}
 
 \Needspace{16\baselineskip}
-\subsection{Compression and the energy of the new shell}\label{sec:shell-bound}
+\subsection{Compression and the Energy of the New Shell}\label{sec:shell-bound}
 
 We need two estimates on the rotated Hamiltonian. Its compression to the new shell vacuum has a summable error. The coupling to the orthogonal complement may grow as $M^{3/10}$ because every excitation there costs at least $cM$. Completing the square then costs $O(M^{-2/5})$.
 
@@ -498,7 +498,7 @@ The superscript denotes compression as a matrix.
 \begin{proof}
 We detail the computations with the uncut generators. Taylor's formula with integral remainder for $e^{-sT}H e^{sT}$ is always used with the cut generators in the actual matrices. Every bounded-order commutator agrees with the uncut expression off the last finitely many number sectors. In the integral remainders the boundary differences have polynomial size and are negligible by the first consequence above. When passing successively through the three conjugations one can divide the gap between $n_j$ and $n_{j+1}$ into, say, six equal buffers. Thus the ensuing Wick norm estimates only need to hold for $\cN\le n_{j+1}+40$. In this proof all errors denoted by $O_{\log}(M^{-\eta})$ in the kernel calculation cost at most $C(1+\log M)^C(1+n_{j+1})^{40}M^{-\eta}$ in matrix norm. For example the free term is commuted at most three times with $G$, and any other vertex at most three times. The commutations with $J,K$ below are through order three at most. Terms already estimated as errors are conjugated unitarily without further expansion. The power 40 follows from \eqref{eq:wicknorm} even using the sum of the degrees before contractions in these products.
 
-\emph{Four creators.}
+\emph{Four Creators.}
 Since $[F,G]=-A_h^\natural$, Taylor expansion and Lemma~\ref{lem:comm} give
 \begin{align}
  e^{-G}H_{j+1}e^G
@@ -513,7 +513,7 @@ In particular the next commutator of the scalar in \eqref{eq:diagC} vanishes. Th
 \end{equation}
 This uses orthogonality of the two disjoint quartet kernels and the fact that $C$ has the same low compression as $C_l$. Expression \eqref{eq:cross} is $O_{\log}(1)$.
 
-\emph{Three creators.}
+\emph{Three Creators.}
 Conjugate \eqref{eq:step4} by $e^J$. The term $[F,J]+B_s^\natural$ has no low compression and is $O_{\log}(M^{-1/4})$. Its commutator with $J$ costs $O_{\log}(M^{-3/4})$. The new terms to retain are
 \[
           [A_l^\natural,J]+[B^\natural-\tfrac12 B_s^\natural,J].
@@ -526,7 +526,7 @@ The first new commutator has zero low compression. For the second only the produ
 \]
 since $4^2 3!=96$. Adding \eqref{eq:diagA} cancels the low number part of $\delta m Q_l$ up to $O_{\log}(M^{-1/2})$ by \eqref{eq:triple-est}. For the omitted $|k|>\sqrt M$ the factor $f_k$ alone suffices. The unused part $(B_h-B_s)^\natural$ is $O_{\log}(M^{1/4})$ with zero compression. The same zero compression holds for $C-C_l$ and $Q_{r'}-Q_l$.
 
-\emph{Low creation terms.}
+\emph{Low Creation Terms.}
 At this point the compression differs from $H_j$ by $D^\natural$, \eqref{eq:cross} and $O_{\log}(M^{-1/2})$ errors. Conjugating by $e^K$ removes $D^\natural$ by \eqref{eq:gens}. The only further commutator requiring attention is $[A_l^\natural,K]$. With one to three contractions the mixed bounds for $A_l$ give at most $O_{\log}(M^{1/2})$ before multiplication by the full norm of $Z$. With four contractions against the six term use its two-to-four bound $\pbound M^{-3/2}$ together with $|A_l|_{\op}\lesssim M$. Four contractions against the four term give the scalar
 \[
        -2\Re\langle X_l^{\rm tot}\vacv,D_4\vacv\rangle
@@ -542,7 +542,7 @@ $C M^{-1/3}+C M^{3/10}(2x+x^2)$. Absorb the last terms in $\frac12 c M x^2+C'M^{
 The low rotation $K$ is small in norm but its commutator with the low four-creation operator has a scalar of order one. Omitting it would require controlling the mixed part of the third-order energy subtraction by a different argument.
 \end{remark}
 
-\subsubsection{Comparison at separated scales}\label{sec:separated}
+\subsubsection{Comparison at Separated Scales}\label{sec:separated}
 
 The comparison of heat traces will start at one fixed shell and send the endpoint cutoff to infinity. We therefore record how the matrices at the starting shell depend on that endpoint. In the first two families the low matrices and rotations at a fixed level are eventually identical to these. The small change in the third family is as follows. At $r\ge4j$ and $j$ sufficiently large relative to the fixed volume, there is no alias in the low sums and
 \begin{equation}\label{eq:sine}
@@ -550,7 +550,7 @@ The comparison of heat traces will start at one fixed shell and send the endpoin
 \end{equation}
 Indeed on the low ball the relative error in every energy, reciprocal or sum of positive energies is $O_L(2^{2j-2r})$ by Taylor's estimate. Use the positive kernel majorants above in the vertices and the two scalar expressions, of total size at most $C(1+j)^C(1+n_j)^4 2^j$. Also for fixed $j$ the lattice matrices of the rotations at that scale converge in norm on the capped spaces to the continuum ones as $r\to\infty$. This uses continuity of the finite matrices, with the shell restrictions defined using the momenta themselves.
 
-\section{Particle number in the interacting heat kernel}\label{sec:thermal}
+\section{Particle Number in the Interacting Heat Kernel}\label{sec:thermal}
 
 The isometries of Section~\ref{sec:rotation} act on subspaces with a particle cutoff. To recover the unrestricted heat trace we must bound the weight of the omitted sectors. The following estimate suffices at every fixed inverse temperature. The proof of essential self-adjointness needs the sharper dependence on the order of the moment derived in Section~\ref{sec:high-moments}.
 
@@ -565,7 +565,7 @@ The numerator denotes $\|(\cN+1)^{p/2}e^{-\beta H/2}\|_{\HS}^2$, initially allow
 
 We represent the trace by a periodic Gibbs law and estimate the effect of conditioning on an event. The argument adapts the variational renormalisation of \cite{BGu} by running the Brownian motions of all frequencies over the same interval and completing one square. It applies to the sharp momentum cutoff as well as the smooth and lattice families.
 
-\subsection{Gaussian fields and products of Wick powers}\label{sec:drift}
+\subsection{Gaussian Fields and Products of Wick Powers}\label{sec:drift}
 
 We work on a flat three-torus of fixed periods. The three cases are continuous coordinates, a spatial square grid with continuous time, and a cubic grid in all three directions. Constants here may depend on its fixed positive periods. Grid integration includes the cell volume. The dual group has counting measure, with harmless volume factors for the orthonormal Fourier convention. Use $|\xi|$ for the length of the centred representative, and $\langle\xi\rangle=1+|\xi|$. Let $N\ge2$. Use a real translation-invariant Gaussian with nonnegative even Fourier multiplier $c$ satisfying
 \begin{equation}\label{eq:cov-class}
@@ -656,7 +656,7 @@ For $\int U_2 Y^2$, if the two $Y$ blocks have the two largest comparable freque
 For $U_2Y$ itself, the comparable blocks give by \eqref{eq:reso} and Bernstein a bound $C_*R^{1/2+\eta}$ at the output scale $R$, allowing logarithms of $N$ in $C_*$. In a separated product the output is comparable to the larger frequency. Bound the low-pass factor in supremum norm and use \eqref{eq:dyad-gauss} on the high factor. Thus for $F=U_2$ or $U_2Y$, on $R\le N$ we have $\|\Delta_R F\|_\infty\le C_* R$ with $C_*\preceq1$, choosing intermediate losses as small as necessary for each given moment bound. For $R>N$ use the bound $C_* N$ from the pointwise product. Summing these against the enlarged blocks of $g$ proves \eqref{eq:dyad-res}. For $WY^j$ the corresponding bound is $C_*\min(R^{1/2},N^{1/2})$. Indeed $Y^j$ has positive H\"older regularity $1/2-\eta$ by \eqref{eq:dyad-gauss}, and in the comparable part sum $\min(K^{1/2+\eta},N^{1/2}) K^{-1/2+\eta}$ for $K\gtrsim R$. Summation against $\min(\|g\|_1,R^{-1}\|g\|_{\rm BV})$ gives \eqref{eq:linear-bv}.
 \end{proof}
 
-\subsection{The conditional drift estimate}\label{sec:drift-coupling}
+\subsection{The Conditional Drift Estimate}\label{sec:drift-coupling}
 
 Let $\gamma_C$ be the Gaussian law of $W$ and let $\nu_C$ have probability density proportional to $e^{-V(\varphi)}$ relative to $\gamma_C$, where
 \begin{equation}\label{eq:pot-gauss}
@@ -718,7 +718,7 @@ Apply the coupling to $A=\{G>t\}$. With probability at least $1/2$ in that coupl
 
 For a continuous time coordinate with finitely many spatial modes the assertions for moments of continuous functionals of the loop pass by removal of the temporary frequency truncation. At fixed $N$ the free paths converge in law in continuous functions by the Fourier covariance and the Gaussian increment bound. The Wick constants converge and the weights are bounded above by quartic stability at this fixed cutoff. Truncation of the functional and lower semicontinuity suffice. The same argument applies to any fixed smooth spatial multiplier of finite support.
 
-\subsection{The oscillator bridge and number moments}\label{sec:heat}
+\subsection{The Oscillator Bridge and Number Moments}\label{sec:heat}
 
 To prove Proposition~\ref{prop:number} we cut the thermal circle into two intervals of equal length. Derivatives of the bridge kernel on one interval represent annihilation operators. Estimates on their products will give the falling factorial moments of $\cN$.
 
@@ -761,7 +761,7 @@ Higher free factors vanish. Their tensor Hilbert norms are $\preceq1$ by exponen
 \end{equation}
 Here we made the unitary change from the real eigenbasis to complex Fourier coordinates.
 
-\subsubsection{Bounds on the differentiated bridge}
+\subsubsection{Bounds on the Differentiated Bridge}
 
 \begin{lemma}\label{lem:tensor}
 Under the full interacting loop law of length $2s$,
@@ -827,7 +827,7 @@ For integer $p\ge1$ the trace with the falling factorial $\cN(\cN-1)\cdots(\cN-p
 This follows on each particle sector, with the identity for quadratic forms obtained by summing nonnegative quantities. The preceding differentiations compute the distributional kernels of the operators on the right, equivalently by integration against oscillator basis functions. The endpoint density of the loop is $K_s(q,q')^2/\tr e^{-2sH}$. Divide each kernel by $K_s$ and use conditional Jensen in the tensor Hilbert norm under this density. The expectation is then bounded by the sum over the finitely many partitions of a constant times the second moments of products of block norms under the full loop measure. Use H\"older, the free bounds and Lemma~\ref{lem:tensor}, taking the loss in each factor sufficiently small. This proves finiteness and the stated estimate for falling factorials, hence for all powers by integer majorisation.
 \end{proof}
 
-\subsection{Growth of the factorial moments}\label{sec:high-moments}
+\subsection{Growth of the Factorial Moments}\label{sec:high-moments}
 
 We now specialise to the sharp continuum cutoff $N=2^l$ and $\beta=2$. To truncate at a polynomial in $l$ while controlling the Hamiltonian image, we will take the order of the moment to grow with $l$. Corollary~\ref{cor:polytrunc} makes this application precise.
 
@@ -863,11 +863,11 @@ Apply this to the block norms of Lemma~\ref{lem:tensor}. For the pure Gaussian t
 In the proof of Proposition~\ref{prop:number}, there are at most $m^m$ partitions of $m$ differentiation labels. The tensor norm for each partition is bounded by the product of at most $m$ block norms, since the labels of the blocks are disjoint. After conditional Jensen, take the $L^2$ norm using H\"older with moments $2m$ of each factor. Squaring the resulting sum proves \eqref{eq:facttail}.
 \end{proof}
 
-\section{The limiting Hamiltonian and the Glimm form core}\label{sec:construction}
+\section{The Limiting Hamiltonian and the Glimm Form Core}\label{sec:construction}
 
 We construct a common Hilbert space from the isometries in \eqref{eq:unitary}. Two density questions enter the proof. The thermal estimates exclude missing spectral subspaces in the limit of the finite sections. The estimates on the histories in \eqref{eq:dressing} show that the prescribed dressed vectors are dense in the form norm.
 
-\subsection{The inductive limit and the heat trace}\label{sec:limit}
+\subsection{The Inductive Limit and the Heat Trace}\label{sec:limit}
 
 For the continuum dispersion take the Hilbert inductive limit $\cK$ of the finite-dimensional sections $(\cS_j,\iota_j)$ of \eqref{eq:unitary}. Write $\kappa_j:\cS_j\to\cK$ for the canonical isometries, and $\cD_0=\bigcup_j\kappa_j\cS_j$. Thus the index $j$ on a representative may always be increased by applying the isometries. Denote the continuum compressed matrices by $h_j=H_j|_{\cS_j}^{\rm comp}$. Define $q$ on $\cD_0$ by the limit of their pairings on successive representatives. The limit exists by \eqref{eq:shell-comp} and
 \begin{equation}\label{eq:qcompare}
@@ -876,7 +876,7 @@ For the continuum dispersion take the Hilbert inductive limit $\cK$ of the finit
 \end{equation}
 We first compare partition functions to obtain a uniform lower bound. To prove closability we then construct a dense family of vectors on which the form defines a bounded Hilbert-space functional.
 
-\subsubsection{Upper and lower trace estimates}
+\subsubsection{Upper and Lower Trace Estimates}
 
 Take any of the three endpoint families in Section~\ref{sec:cutoffs}. Fix an arbitrary $\beta>0$ and apply Proposition~\ref{prop:number} at this same inverse temperature. Put
 \[
@@ -923,7 +923,7 @@ All traces are finite and the computed expectations finite by \eqref{eq:tails}. 
 Combining the two inequalities gives $a_r\le a_{4\lfloor r/10\rfloor}+C_\beta 2^{-\lfloor r/10\rfloor/3}$. Iteration to a bounded index has uniformly summable errors, which bounds $a_r$ and then $b_j$. The bottom eigenvalues are bounded below by the negative logarithms of the respective traces divided by $\beta$. Equation \eqref{eq:qcompare} now gives the lower bound for $q$.
 \end{proof}
 
-\subsubsection{Closability of the limiting form}\label{sec:closable}
+\subsubsection{Closability of the Limiting Form}\label{sec:closable}
 
 Uniform bounds on compressed forms alone do not prove closability. We construct a form-dense set on which the first argument of $q$ defines a bounded Hilbert-space functional in the second. For this step one more correction, used only in the proof, is convenient.
 
@@ -974,7 +974,7 @@ by \eqref{eq:qcompare}, first for $w\in\cD_0$.
 These vectors are dense in $\mathcal V_c$. Indeed lift an arbitrary fixed section to $k_0$, discard its tail above $k_0^6$ at vanishing form cost by \eqref{eq:number-transfer} and the series estimate after it, and start the construction there. The sum of the form errors tends to zero as $k_0$ increases. Thus every element of $\ker i$ is orthogonal to a dense set in $\mathcal V_c$. This proves injectivity and hence closability.
 \end{proof}
 
-\subsection{Spectral convergence and functional calculus}\label{sec:spectral}
+\subsection{Spectral Convergence and Functional Calculus}\label{sec:spectral}
 
 Write $\bar q$ for the closure and $H_\circ$ for the associated operator on $\cK$. Each section is furnished with its original Hilbert norm, and the image of $\cD_0$ is a form core by construction. For a fixed section vector $v=\kappa_j z$, denote by $v^{(r)}$ the lift of $z$ to the full endpoint space at parameter $r$ by the corresponding isometries at that dispersion. We only use this for $r$ large. Different fixed representatives give vectors at distance $o(1)$ by continuity of each fixed rotation. Below, $x_r$ converges to $x\in\cK$ in the section sense if for every $\epsilon>0$ there exists $v\in\cD_0$ such that
 \[
@@ -1015,7 +1015,7 @@ Suppose fixed bounded factors on $\cK$ are approximated by uniformly bounded cut
 Cyclically put such an interval first, truncate its spectrum at a gap, and use the preceding theorem in its finite-dimensional span. The discarded trace is bounded by the heat tail times a uniform bound on the remaining factors.
 \end{proof}
 
-\begin{corollary}[A common Hilbert space]\label{cor:norm}
+\begin{corollary}[A Common Hilbert Space]\label{cor:norm}
 There are unitaries $\mathcal J_r$ from the endpoint Fock spaces onto $\cK$ for which section convergence is ordinary norm convergence of the transported vectors. In particular for $t>0$ and $z$ off the real axis,
 \begin{align*}
  \|\mathcal J_r e^{-t H_r^{(r)}}\mathcal J_r^*-e^{-tH_\circ}\|_1&\longrightarrow0,\\
@@ -1028,7 +1028,7 @@ For the sharp cutoffs one can require $\mathcal J_r$ to coincide with $\kappa_r$
 For each $r$ choose a common section $m(r)\to\infty$ sufficiently slowly that the products of the endpoint rotations between any fixed starting level and $m(r)$ differ in norm from the corresponding continuum products by $o(1)$ on that starting section. To make the diagonal argument explicit, for each $m$ first ensure agreement within $1/m$ for all starting levels at most $m$, using continuity of finitely many matrices, then increase $m$ only after the corresponding threshold in $r$. Map the endpoint lift of that section onto $\kappa_{m(r)}\cS_{m(r)}$ by the given isometries. Both orthogonal complements have countably infinite dimension, so complete this map arbitrarily to a unitary. For a complete sharp endpoint all finite rotations agree exactly. By construction every fixed lifted section converges, so approximation gives the asserted equivalence for general vectors. Use convergence of finite eigenvalue clusters from Theorem~\ref{thm:spectrum}, cutting the heat remainder in trace norm by \eqref{eq:trace-limit} and the resolvent remainder in operator norm by the reciprocal spectral distance. Arbitrary choices on the two complements drop out of both estimates.
 \end{proof}
 
-\begin{corollary}[Particle truncation on bounded spectral subspaces]\label{cor:polytrunc}
+\begin{corollary}[Particle Truncation on Bounded Spectral Subspaces]\label{cor:polytrunc}
 For the sharp continuum cutoffs there is a fixed integer $p$ such that for each fixed $E$ and every unit vector $\psi_l$ in the spectral subspace of $H_l$ below $E$,
 \begin{equation}\label{eq:polytrunc}
        \|(1+\cN)^2\id_{\cN>(1+l)^p}\psi_l\|
@@ -1044,11 +1044,11 @@ Use Lemma~\ref{lem:facttail} with $m=l$. By Theorem~\ref{thm:spectrum} the parti
 Choose $p$ larger than the exponent on $2+l+m$ in \eqref{eq:facttail} plus two. The squared tail is then at most $C_E\exp(-c l\log(2+l))$ for large $l$, proving \eqref{eq:polytrunc}.
 \end{proof}
 
-\subsection{Convergence of the dressed vectors}\label{sec:dress}
+\subsection{Convergence of the Dressed Vectors}\label{sec:dress}
 
 We return to the continuum momenta on the torus and to the recursion of Section~\ref{sec:eo-def}. The comparison with the auxiliary isometries must hold both for each fixed input and for inputs whose starting level increases. The first assertion gives existence of \eqref{eq:two-limits}. The second gives density in the form norm.
 
-\subsubsection{Size of the histories}
+\subsubsection{Size of the Histories}
 
 In the first regime the lower cutoffs and $w$ are fixed. In the second,
 \begin{equation}\label{eq:moving}
@@ -1073,7 +1073,7 @@ This bound also holds if finitely many outer exponentials are shortened by a bou
 \begin{proof}
 The partial sums of the $j_\alpha$ grow at least as $c(m-1)^4$, since once the sum is at least one, its increment is greater than its three-quarter power, so its fourth root increases by at least a constant. An initial zero can occur only once. Also $m\lesssim1+k^{1/3}$ since the sum before the final term is at most $k^{4/3}$. The particle support is at most $n_0+C m+4\sum_{i<k} i$. The number of histories at a given $s$, including the types of steps and contracted shell labels, is bounded by $\exp(C(1+s)^{1/4}\log(2+s))$.
 
-\emph{The inner products of vertices.}
+\emph{The Inner Products of Vertices.}
 An individual step, before the outer exponentials are applied, costs at most
 \begin{equation}\label{eq:stepcost}
    C (1+n_0+m+s)^C\,2^{-j/2}\prod_{i\ {\rm used\ at\ this\ step}} 2^{-i/2}.
@@ -1103,7 +1103,7 @@ Signs of the momentum arguments can be changed by reflection. These are bounds f
 
 In the moving regime a nonempty history has $s\ge l$. Thus all the polynomial factors in a nonempty inner term are absorbed into \eqref{eq:cost}. The empty term requires the next estimate.
 
-\emph{The outer exponentials.}
+\emph{The Outer Exponentials.}
 Process them in increasing $i$. At shell $i$ the input has at most $D_i=n_0+C(m+i^2+1)$ particles including those created by the preceding factors. In estimating a single factor allow $4i+20$ more particles. Let
 \[
              \epsilon_i=C(1+i)^C\,2^{-i}(1+D_i+4i+20)^3.
@@ -1127,7 +1127,7 @@ For $i$ greater than a sufficiently large multiple of $\log(2+m+n_0)$, the error
 Before the outer product the number of particles above the starting scale is at most $C m$ plus the fixed input count in the first regime. For the moving regime none of the input particles is above the start. Split by the counts in the individual shells. The largest occupied index is bounded by $s$ plus a fixed constant in the first case and by $s$ for nonempty histories in the second. Thus there are at most $(C(2+s))^{C(m+1)}$ pieces, with constants allowed to depend on the fixed input. Processing a lower shell does not change the count in a higher one. Use $C^{1+b}$ on occupied or shortened shells (at most $C(m+1)$ of these), and \eqref{eq:almostunit} on the others. The product of these bounds and the preceding inner estimates proves \eqref{eq:cost}.
 \end{proof}
 
-\subsubsection{Comparison with the shell rotations}
+\subsubsection{Comparison with the Shell Rotations}
 
 The form norm on a sector of polynomial particle count can grow as $2^{k/2}$ times a polynomial in $k$. The extra factor $2^{-c k^{3/4}}$ in the next lemma will make the differences summable even after this loss.
 
@@ -1147,13 +1147,13 @@ Put $M=2^k$. We omit vacuum tensor factors. With $Y$ as in Section~\ref{sec:rota
 \end{equation}
 We justify this by separating histories. In what follows the polynomial factors cost at most $\exp(C(1+s)^{1/4}\log^2(2+s))$ as in Lemma~\ref{lem:outer}, possibly times a fixed polynomial in $k$. Such a factor is harmless in sums with $s\ge k+c_0 k^{3/4}$, or with an equivalent extra decay in the bound on the history. The sign of $Y$ in \eqref{eq:rec} comes from the first line of \eqref{eq:EO}.
 
-\emph{Old histories.}
+\emph{Old Histories.}
 If no $j$ or inserted $W$ has index $k$, all output legs stay below $M$. In acting on the input the enlarged range of annihilators is immaterial. The only change besides $E_{k,k}$ is in $\Delta[j]$. For a change at a marked step $j<k$ the factor $2^{-j/2}$ of \eqref{eq:stepcost} can be replaced by $C(1+k)^C2^{-k}$, using \eqref{eq:delta} and the extra $2^{-j}$ from $\Gamma$. Summing the telescoped differences costs $2^{-k+o(k)}$. For instance the majorant for index sum $s$ and marked step $j$ has factor $2^{-k-(s-j)/2}$ and $j\le k$, which gives this assertion on summing.
 
-\emph{Large labels.}
+\emph{Large Labels.}
 An insertion of $W_k$ costs $2^{-k/2}$. If its associated $j$ is at least $k/2$ there is already another factor $2^{-k/4}$. For smaller $j$ use the improved bound in Lemma~\ref{lem:outer} for a single line from $W_k$, or the bound $1/\max(I,J)$ up to logarithms for a double contraction to $W_k$. Thus all such terms are negligible. If $j=k$ occurs before the last step, the next step has label greater than $k^{3/4}$ by \eqref{eq:admissible}. These terms are negligible as well.
 
-\emph{A last vertex of scale $k$.}
+\emph{A Last Vertex of Scale $k$.}
 Only histories with remaining sum less than $k^{3/4}$ need be retained. The $C$ and $\Delta$ vertices cost $2^{-k}$ times the polynomial factors by the proof of \eqref{eq:stepcost}. For $B[k]$ all surviving created energies besides those of $B[k]$ sum to at most $C(1+s)2^{1+k^{3/4}}$. One can therefore replace the denominator of the last $\Gamma$ by the sum on the three creators of $B[k]$, at relative cost at most $C(1+s)2^{1+k^{3/4}-k}$. Keep only the part with incoming momentum at most $\sqrt M$. In the first line of \eqref{eq:EO} the discarded part now has tensor norm $\pbound M^{-3/4}$ by \eqref{eq:gens}. In the second line the incoming momentum contracts against an inserted quartet of index below $k^{3/4}$, so it is already soft for large $k$. Thus the remaining operator on the left of the inner product of vertices is $-Y$, or its one contraction with an inserted $W_i$.
 
 For explicit counting, fix the preceding history with multiplicities $x_i$. In commuting $Y$ through the outer product one obtains
@@ -1165,11 +1165,11 @@ For explicit counting, fix the preceding history with multiplicities $x_i$. In c
 \]
 where all products start at $l_1$. Indeed $Y$ has just one annihilator. The multiplicity of the differentiated power cancels its last factorial. This is exactly the single extra use of $W_i$ in \eqref{eq:EO}. All small preceding histories admit the extra label $k$ by \eqref{eq:admissible}, including the empty history for $k\ge l_2$. The terms of the identity with preceding sum plus extra insertion index at least $k^{3/4}$ may be restored at the asserted error, since $Y$ costs $C2^{-k/2}$, its contraction with $W_i$ costs in addition $C(1+i)^C2^{-i/2}$, and the same count and outer estimates apply. The earlier changes in $\Delta$ cost even less. This proves \eqref{eq:rec}.
 
-\emph{The unitary replacement.}
+\emph{The Unitary Replacement.}
 On vectors of polynomial particle count $Y=O(2^{-k/2}\operatorname{poly}(k))$ and $Z=O(2^{-k}\operatorname{poly}(k))$ by \eqref{eq:gens}. Since $Y^*$ kills a low vector, the last two rotations applied to $T_k w$ give $(1-Y)T_k w$ up to $O(2^{-k}\operatorname{poly}(k))$, by Taylor's formula. For the first rotation use \eqref{eq:almostunit}. On $Y T_k w$ the high count is at most three, and $X^*Y T_k w$ costs $O(2^{-k}\operatorname{poly}(k))$. To see this, the terms with no contraction kill the high vacuum. In every other term at most three legs of $X^*$ contract into $Y$, so use the mixed norm of $X$ and $|Y|_{\op}\lesssim 2^{-k/2}$. All these finite calculations fit below the cap for $k$ large. This proves \eqref{eq:diff}.
 \end{proof}
 
-\subsection{Identification of the closed Glimm form}\label{sec:form-core}
+\subsection{Identification of the Closed Glimm Form}\label{sec:form-core}
 
 \begin{theorem}\label{thm:dress}
 For either sign, the map sending the label of $T_k w$ to $\lim_k\kappa_k T_k w$ identifies the completed Hilbert space and closed form of \eqref{eq:two-limits} with $\cK$ and $\bar q$ of Section~\ref{sec:limit}. In particular $H_{\rm G}$ is carried to $H_\circ$.
@@ -1193,11 +1193,11 @@ Conversely fix $z$ in any one section and lift it to $z_l$ in the $l$th section 
 One may end the last shell at an arbitrary radius between $2^k$ and $2^{k+1}$. In \eqref{eq:triple-est} the upper sphere changes radius, with the identical annulus bound. All mixed norms and the estimates for histories are upper bounds for restrictions, including \eqref{eq:delta} with a partial final triple shell. In \eqref{eq:rec} the new $B[k]$ has its three creators below the final radius and the new quartet is correspondingly restricted. Thus the last partial step has the same compression estimate and the same form error as the complete one, uniformly in the radius. Pairings at this step have the same limits by Cauchy--Schwarz in the shifted form on the preceding finite-dimensional space and the polynomial particle estimates for the difference. More explicitly the comparison in \eqref{eq:shell} between $U_k z$ and the difference costs at most $C2^{3k/10}\|z\|$ times its norm on the high component. On the low component one uses the shifted low section form after rotation back, which is positive with the same uniform lower bound by \eqref{eq:qcompare}. The small difference and its inverse rotation have the same polynomial particle tail estimates as above. This argument does not require a prior lower bound for a partial-shell Hamiltonian. It applies with boundary ties treated consistently.
 \end{remark}
 
-\section{Unitary equivalence on the spatial torus}\label{sec:equivalence}
+\section{Unitary Equivalence on the Spatial Torus}\label{sec:equivalence}
 
 We prove Theorem~\ref{thm:main} in the representation of Theorem~\ref{thm:dress}. We first construct the time-zero fields. Irreducibility makes the ground vector cyclic and, together with positivity at the lattice cutoff, gives simplicity. We then identify the Euclidean laws at fixed periods and let the time period tend to infinity.
 
-\subsection{The time-zero Weyl operators}\label{sec:fields}
+\subsection{The Time-Zero Weyl Operators}\label{sec:fields}
 
 For $y$ of finite momentum support put $D(y)=a^*(y)+a(y)$, with annihilation antilinear. Write $D_k(y)$ for its action at cutoff $k$. On low Fock modes this includes both the coordinates and their canonical conjugates, by varying $y$ over the complex one-particle space.
 
@@ -1231,7 +1231,7 @@ For explicit functional calculus convergence, on $(\Phi_0(y)\pm i)\cD_0$ apply t
 For real trigonometric $h$ we write $\phi(h)$ and $\pi(h)$ for the limits of the coordinate and momentum smearings, using the free frequencies. The latter in Lebesgue coordinates is $-i\partial_h$. In particular $\pi(h)$ denotes the conjugate momentum. One may use smooth tests as well. To see the continuity needed for this extension, take an initial section vector and a unit one-particle mode of momentum $p$. On its lifts the norm of the corresponding linear field is bounded by $C_z(1+\log(2+|p|))$ uniformly once the mode is present. For this bound use \eqref{eq:number-transfer} up to its first section and then sum \eqref{eq:weylcomm}. The frequency weights in the coordinate and momentum have at most polynomial growth. Thus smooth Fourier tails can be discarded uniformly on these vectors, also for Weyl operators by the Weyl relation and $\|(e^{iD}-1)u\|\le\|Du\|$. On spatial lattices sampling adds rapidly decreasing Fourier tails folded into the Brillouin zone, with the same conclusion by the triangle inequality.
 
 
-\begin{corollary}[Comparison on the original dressed sequences]\label{cor:direct}
+\begin{corollary}[Comparison on the Original Dressed Sequences]\label{cor:direct}
 Let $v,w$ be input labels for \eqref{eq:dressing}, and let $[v],[w]$ be their vectors in the dressed completion. For any $b\in C_b(\R)$ one has
 \[
   \lim_k\big\|b(H_k)T_k v-T_k w\big\|
@@ -1242,7 +1242,7 @@ With $b$ replaced by a word in bounded continuous functions of energy and coordi
 \begin{proof}
 For complete shells $\mathcal J_k T_k v=\kappa_k T_k v$ eventually, by the polynomial particle support of a fixed dressed input, and the latter converges by Theorem~\ref{thm:dress}. For a partial shell use the one last step estimate of Remark~\ref{rem:partial}. Apply Theorem~\ref{thm:spectrum} and Lemma~\ref{lem:weyl} successively. This makes the comparison on specified cutoff states independent of choices of eigenvectors or unitary completions.
 \end{proof}
-\subsection{Irreducibility and simplicity of the ground state}\label{sec:irreducibility}
+\subsection{Irreducibility and Simplicity of the Ground State}\label{sec:irreducibility}
 
 We first show that a projection commuting with the coordinate fields and the dynamics also commutes with conjugate momenta. A partial trace estimate then forces every such projection to be scalar. The resulting cyclicity will exclude a second ground vector.
 
@@ -1273,7 +1273,7 @@ Let $P_0$ be the projection in the lemma. It preserves the form domain and can b
 The core statement in Lemma~\ref{lem:weyl} implies strong commutation with $\pi(h)$. Varying $h$ proves the lemma.
 \end{proof}
 
-\subsubsection{Partial traces and the commutant}
+\subsubsection{Partial Traces and the Commutant}
 
 We prove irreducibility directly. The point is that the part of a newly created quartet at momenta comparable to the old cutoff need not be small. It is the \emph{mixed tensor norm} that makes the following estimate possible.
 
@@ -1322,7 +1322,7 @@ where $\rho_u,\rho_v$ are their reduced density matrices on the inside modes. In
 For fixed $m$ the inside density matrices of $u_r,v_r$ converge in trace norm to these inside density matrices. Their Weyl expectations converge by Lemma~\ref{lem:weyl}. Finite oscillator matrix units are integrals of Weyl operators against Schwartz functions, by ordinary Fourier inversion on the finite-dimensional coordinate kernel. Thus those matrix elements converge. The limiting density has trace one, so cutting to a large finite block and bounding the off-diagonal trace norms by the square root of the missing mass gives trace norm convergence. Square roots converge in Hilbert--Schmidt norm, for example by finite-rank approximation or the trace square-root inequality. Hence the displayed bound tends to zero for orthogonal section vectors by \eqref{eq:cross-tr}. Since the sections are nested and total, this makes every commutant contraction scalar. The second assertion follows from Lemma~\ref{lem:momentum}.
 \end{proof}
 
-\subsubsection{The ground state}
+\subsubsection{The Ground State}
 
 \begin{proposition}\label{prop:simple}
 The lowest eigenvalue of $H_\circ$ is simple. Every unit ground vector is cyclic for the algebra generated by the coordinate Weyl operators and $e^{-tH_\circ}$, $t>0$.
@@ -1339,11 +1339,11 @@ There is a positive gap \emph{above the entire limiting ground cluster} by compa
 by positivity, with $T$ the sum of the heat times. This converges to zero. On passing to the limit all such matrix elements between $v,w$ vanish, contradicting cyclicity.
 \end{proof}
 
-\subsection{Matching the Euclidean regularisations}\label{sec:regularisation}
+\subsection{Matching the Euclidean Regularisations}\label{sec:regularisation}
 
 The spectral convergence in Section~\ref{sec:spectral} already compares the three spatial cutoffs. We now connect the corresponding time-circle laws to a smooth cutoff in all three directions and to the nearest-neighbour Euclidean lattice. The finite part of the quadratic term must be tracked in both comparisons.
 
-\subsubsection{A covariance interpolation}
+\subsubsection{A Covariance Interpolation}
 
 In the notation of Section~\ref{sec:drift} let $C_\theta$ interpolate linearly between two covariances on the same torus or cubic grid, $0\le\theta\le1$. Temporarily assume finitely many frequencies. Write $C(x)$ for the translation-invariant kernel at the current parameter, $c$ for the multiplier, $\dot C$ and $\dot c$ for their derivatives. Let $d(x)$ denote distance from zero. We assume \eqref{eq:cov-class} and
 \begin{equation}\label{eq:interp-hyp}
@@ -1415,7 +1415,7 @@ All higher moments follow from the bounded chaos order. This use of Gaussian Poi
 Finally apply \eqref{eq:Gder} on the segment from $W-\lambda Y$ to $W-\lambda Y+S$ in each event coupling. Since $B(S)\lesssim\|S\|_{H^1}$, Corollary~\ref{cor:transfer} gives the asserted $L^1$ estimate with deterministic scalar $\E G(W-\lambda Y)$. Inserting it in \eqref{eq:interp} and integrating the segment proves the proposition.
 \end{proof}
 
-\subsubsection{The finite mass on the time circle}
+\subsubsection{The Finite Mass on the Time Circle}
 
 Let $G$ be the continuum massive free kernel on $\R\times S$ and write $G^\beta$ for its periodisation. For $I_\beta=[-\beta/2,\beta/2)$ define the finite numbers
 \begin{align}
@@ -1452,7 +1452,7 @@ For the grid, choose a smooth three-dimensional profile supported sufficiently f
 Compare to the low-supported smooth profile by the same interpolation. Below a small multiple of $N$ the difference of the multipliers has derivatives of order $j$ bounded on annuli by $C_j N^{-2}R^{-j}$, by expanding the sine symbol. At the top scale the same bound holds using smooth periodic differentiation. Consequently each annular difference has kernel $L^1$ norm $O(N^{-2})$, giving the logarithm allowed in \eqref{eq:interp-hyp}. The individual covariance kernels obey the preceding annular bounds through $R\asymp N$ by periodic integration by parts. This proves the second comparison. Sampling a smooth test instead of a trigonometric polynomial costs a rapidly decreasing aliasing error in the low-supported comparison, and $\|\varphi\|_1\preceq N^{1/2}$ suffices to bound it. If $N$ for one family differs by a fixed multiplicative factor from that of another, the comparison uses the same proof since only fixed profile support constants change.
 \end{proof}
 
-\subsubsection{Changing the radius in the mass subtraction}\label{sec:mass-shift}
+\subsubsection{Changing the Radius in the Mass Subtraction}\label{sec:mass-shift}
 
 The cutoff in the mass integral must be specified separately from the field cutoff. For example \cite[p.~888]{EO} displays a $4\sigma/3$ subscript in the mass integral. Here is the conversion when a radial bound is imposed on each of the three momenta. Let $d(R)$ denote the time-line integral in Section~\ref{sec:cutoffs} with each spatial length less than $R$, for the ordinary dispersion. For fixed $\alpha>0$,
 \begin{equation}\label{eq:shift}
@@ -1481,7 +1481,7 @@ The remaining radial integral proves \eqref{eq:shift}.
 
 For clarity, the power error after this matching does not accumulate in the domain argument. In a shell step it changes the low quadratic cancellation by at most $O((1+j)^C2^{-j})$ in tensor norm and still satisfies \eqref{eq:delta}. In the pair kernel divided by the two created energies the same extra error is $O_{\log}(M^{-1})$. Thus \eqref{eq:shell} and \eqref{eq:diff} remain valid, or one can use the original auxiliary rotations and treat the extra coefficient as an error. On a capped section the difference of the Hamiltonian matrices tends to zero in norm by \eqref{eq:wicknorm}. On the endpoint Gibbs space \eqref{eq:number-thermal} holds uniformly for either coefficient and the difference in expected energy is $o(1)$, so the variational inequalities hold with the same limits. The scalar \eqref{eq:energy} is unchanged.
 
-\subsection{Time-zero rows and the periodic vacuum}\label{sec:vac}
+\subsection{Time-Zero Rows and the Periodic Vacuum}\label{sec:vac}
 
 The interpolation argument compares bulk laws. To identify the time-zero fields we must also recover the rows. For oscillator loops the finite-dimensional Feynman--Kac formula gives the row laws at any fixed period. We need a bound uniform in the cutoff on replacing bulk tests by rows, or conversely. If $Q(h)$ denotes the linear coordinate smear of the measured field, the thermal process satisfies
 \begin{equation}\label{eq:rowinc}
@@ -1505,7 +1505,7 @@ For the cubic Euclidean grid with even numbers of sites one can obtain the corre
 \]
 by expanding the shifted square and projecting $w$ onto the range of $D$. The normalisation uses the grid volume element on bonds. For the time-only version take the same spatial test on all the normal bonds of the interval and expand to second order to get \eqref{eq:rowinc}. The full version gives the infrared bound at nonzero frequency used in Section~\ref{sec:infinite}. For commensurable periods we can always choose an even refining sequence.
 
-\subsubsection{From the thermal trace to the vacuum representation}
+\subsubsection{From the Thermal Trace to the Vacuum Representation}
 
 \begin{proof}[Proof of Theorem~\ref{thm:main}]
 At fixed $\beta,L$ the normalised cutoff heat trace computes the expectation of products of phases at ordered circle times. Merge factors at coincident times first. In each family the characteristic functions of the rows then have limit
@@ -1523,11 +1523,11 @@ Shift by $E_{\rm G}$ in \eqref{eq:thermalword}. With fixed inserted times send t
 For the OS identification send each product of phases at ordered nonnegative times to the corresponding heat word applied to $\Omega_{\rm G}$. Its reflected Gram matrix is exactly the one just computed. Products of row phases are total on the OS side by the time averaging and bulk approximation above and Fourier uniqueness on each finite list. Bounded phases converging in probability converge in $L^2$, which dominates the OS norm. They are total on the Hamiltonian side by Proposition~\ref{prop:simple}. Thus this isometry extends onto, and its inverse is the stated $V$. Inserting a phase at zero and translating the positive half by a positive time prove the two intertwinings, including equality of generator domains by the spectral theorem. Real-time evolution follows by functional calculus.
 \end{proof}
 
-\section{The unitary in boundary coordinates}\label{sec:boundary}
+\section{The Unitary in Boundary Coordinates}\label{sec:boundary}
 
 Theorem~\ref{thm:main} determines $V$ on a dense set of vacuum vectors. We now compute $V$ on the original dressed labels. We first choose a boundary measure for which the cutoff reference vectors converge. In this representation the ground vector gives the change of measure to the vacuum row law. The resulting formula for $V$ is \eqref{eq:intertwiner}.
 
-\subsection{The boundary measure and its reference vector}\label{sec:boundary-law}
+\subsection{The Boundary Measure and Its Reference Vector}\label{sec:boundary-law}
 
 Work with the sharp or smooth Fourier cutoffs. Use Gaussian Fock coordinates, i.e.\ divide the Lebesgue wavefunction by the free vacuum. The reference law on the row is $\gamma$ with covariance $(2\omega)^{-1}$. Missing modes may be adjoined as independent free modes. For a spatial multiplier $\rho$ define
 \begin{equation}\label{eq:bdy}
@@ -1546,7 +1546,7 @@ The vectors $\chi_\rho$ converge in the section sense to a unit vector $\chi$ in
 initially on bounded continuous cylinders extends to a unitary $U_0:L^2(\nu^0)\to\cK$. The vacuum in these coordinates can be chosen to be $e_0=U_0^*\Omega_{\rm G}>0$ almost everywhere. The vacuum row law is $e_0^2\nu^0$. In particular the ground-state transform is an onto identification with the time-zero representation.
 \end{theorem}
 
-\subsubsection{Bounds on the boundary tilt}
+\subsubsection{Bounds on the Boundary Tilt}
 
 At one step write $M=2^j$ and let $Q_l,Q_{r'}$ refer to the restrictions of the same multiplier to levels $j,j+1$. Let $Q_u=(1-u)Q_l+uQ_{r'}$ with $0\le u\le1$ and $\chi_u$ its normalised exponential. All estimates below allow the final shell to be partial.
 
@@ -1582,7 +1582,7 @@ Young's inequality absorbs these and the linear term into half the drift cost an
 Finally, if $\|P_0\|_{L^2(\gamma)}=1$ and the degree is $d\ge1$, its norm has tail $\le C\exp(-c t^{2/d})$ by hypercontractivity and Minkowski. By Cauchy--Schwarz the tilted tail is bounded by $C\exp(C_{\delta} M^\delta-c't^{2/d})$ for every $\delta>0$. Integrating the minimum of this and one proves \eqref{eq:polybdy}. Degree zero follows directly.
 \end{proof}
 
-\subsection{Convergence and cyclicity of the reference vector}
+\subsection{Convergence and Cyclicity of the Reference Vector}
 
 \begin{lemma}\label{lem:bdy-step}
 If $f$ is a polynomial of degree at most three in the modes below $M$, then for every $\eps>0$
@@ -1643,7 +1643,7 @@ Thus the exponentials can be truncated uniformly in squared norm. At fixed trunc
 Commuting translations with coordinate phases shows invariance of the cyclic space under the entire finite-mode Weyl system. Proposition~\ref{prop:irr} proves surjectivity. Finally, the positive Schr\"odinger heat kernels in free Gaussian coordinates at the sharp cutoffs give positivity preservation in $L^2(\nu^0)$ by testing between nonnegative continuous cylinder multiples of $\chi_k$ and passing to the limit. A ground vector can be chosen nonnegative by the same test on the simple ground projection (or by the spectral inequality for its absolute value). If it vanishes on a set of positive measure, every word of phases and heat operators applied to it vanishes there too, by domination by the heat operator of total duration on the ground vector. This contradicts cyclicity. Thus $e_0>0$ almost everywhere and the ground-state transform is onto as asserted.
 \end{proof}
 
-\subsection{Amplitudes as kernels}
+\subsection{Amplitudes as Kernels}
 
 We now express the heat operator on the boundary space as an integral kernel. The choice of reference probability determines the normalisation at both endpoints. At a cutoff let $p_s^{\rm f}(x,y)$ be the free heat kernel with respect to $\gamma$ in Gaussian coordinates, so the free ground energy is zero. For $s>0$ form the amplitude
 \begin{equation}\label{eq:amp}
@@ -1677,7 +1677,7 @@ For comparison with the boundary Gaussian of \cite[Section 2 and Definition 3.13
 \]
 Indeed the variance doubles and the Wick fourth power acquires a factor of four. The pushed-forward probability has density proportional to $\exp(-2Q_\rho(z/\sqrt2))$ relative to $\gamma'$. In this probability the kernel is $\mathcal A_{r,s}(z/\sqrt2,z'/\sqrt2)$, by change of variables in its integral against a test function. Thus the comparison requires the stated quartic coefficient and both rescaled endpoint evaluations. A scalar energy shift alone cannot identify amplitudes with different boundary normalisations.
 
-\subsection{Image of a dressed state under the unitary}
+\subsection{Image of a Dressed State Under the Unitary}
 
 We can now compute the image of each input label in \eqref{eq:two-limits}. Let $T_k v$ be written as a function in the free Gaussian representation and take $\chi_k$ at the same sharp cutoff. Use variables $X_k,X$ as in Corollary~\ref{cor:amp}. The strong convergence just proved gives
 \begin{equation}\label{eq:wavefunction}
@@ -1698,11 +1698,11 @@ To write the map to the OS space, let $\pi_0=e_0^2\nu^0$ and let $J$ send a time
 \end{equation}
 For example the right side takes the ground vector to the constant one on the vacuum row and takes every coordinate phase to the same multiplier. The heat kernel formula proves its intertwining with the positive-time semigroup. This determines the self-adjoint generator by its resolvents.
 
-\section{Essential self-adjointness on the periodic dressed domain}\label{sec:esa}
+\section{Essential Self-Adjointness on the Periodic Dressed Domain}\label{sec:esa}
 
 Theorem~\ref{thm:main} identifies the Friedrichs operator of the periodic form. For Theorem~\ref{thm:esa} we must show that the plus vectors belong to its operator domain and are dense there in graph norm. The first assertion follows from the cancellations in Section~\ref{sec:graph}. The second requires a bound uniform in the starting shell and a dense range argument. We continue to work on the fixed torus, where Theorem~\ref{thm:dress} identifies $H_{\rm G}$ with $H_\circ$.
 
-\subsection{Cancellation of the residual pair and the graph bound}\label{sec:graph}
+\subsection{Cancellation of the Residual Pair and the Graph Bound}\label{sec:graph}
 
 Let $\Delta_k$ be the full residual pair creator of Section~\ref{sec:eo-def} before shell restriction, including the bottom block and $t_0$. Write $\varepsilon=\pm1$ for the sign multiplying $\Delta[j]$ inside the parentheses in the first line of \eqref{eq:EO}. The outer minus sign in the recursion makes $T_k^+$ contribute the negative of the residual pair when the free energy acts. We keep both signs in the estimate to locate the domain difference precisely.
 
@@ -1717,7 +1717,7 @@ In particular $\sup_k\|H_kT_k^+w\|<\infty$. The dressed limits for this plus pre
 
 We prove the estimate before passing to the limiting operator. At a fixed cutoff the sums are finite. We first commute the annihilators through the outer quartet factors, then classify the remaining contractions with the inner histories. In this calculation $C$ denotes either a bound or the $(2,2)$ vertex.
 
-\subsubsection{The truncated exponential and its contractions}
+\subsubsection{The Truncated Exponential and Its Contractions}
 
 Let $\mathcal I$ consist of the active quartet shells $l_1\le i<k$, and introduce commuting variables $z_i$ for $i\in\mathcal I$. Put
 \[
@@ -1744,7 +1744,7 @@ A factor $1-z_i$ forces the outer factor in shell $i$ to be just its last allowe
 \]
 which is $\le C e^{-c i\log(2+i)}$ for large $i$ in this range. The count of occupied shell choices if the support also involves $i$ has the extra factor $(2+i)^{C(m+1)}$, still absorbed. This proves the assertion. We will refer to these terms as last powers.
 
-\subsubsection{Cancellations on commuting to the right}
+\subsubsection{Cancellations on Commuting to the Right}
 
 In the following calculation suppress $k$ on the full vertices, and let $N_1=\sum_p f_p a_p^\dagger a_p$, $N_2=\sum_p f_p a_{-p}a_p$, so $Q=N_2^\natural+2N_1$. Put
 \[
@@ -1780,7 +1780,7 @@ Denote by $R_A,R_B$ the terms of $(A^*)^W,(B^*)^W$ respectively with no more tha
 \end{equation}
 This separation is made only after applying the preceding cancellations to full histories.
 
-\subsubsection{Power counting for the annihilation vertices}
+\subsubsection{Power Counting for the Annihilation Vertices}
 
 Expand $R_A\mathcal S$ and $R_B\mathcal S$ in Wick terms. Call the $A^*$ or $B^*$ the root. We mark two types of configuration.
 \begin{enumerate}
@@ -1812,7 +1812,7 @@ There are no self-contractions at one vertex. In the one-root case with three li
 
 It follows that at each non-discarded level there is a gain $2^{-c v}$ for each component except for vertices in the two marked configurations, with some absolute $c>0$ after sharing. This follows from \eqref{eq:graph-power} for large components and integrality of the strictly negative exponents for the others. In a marked triangle with labels $i,j$, one also gains $2^{-c|i-j|}$ in total, up to the discarded levels. Indeed above the smaller index and below the larger one, only a pair of lines can join the root to the larger vertex, and its denominator is paid. Taking the square root, the total bound for an unmarked graph has a factor $2^{-cs}$, changing $c$ as necessary. The factors $2^{C V^2}$, \eqref{eq:subexp} and the number of scale assignments $(C(1+s))^{CV}$ are absorbed. For a marked triple the same proof pays for every label but $j$, and for a triangle every label but $i,j$ with the extra gain for $|i-j|$. If the marked step is not last, the next label exceeds $j^{3/4}$ by \eqref{eq:admissible}. Thus the decay is at least $2^{-c s^{3/4}}$ before the subexponential costs. It is summable in all these cases.
 
-\subsubsection{The last marked step}
+\subsubsection{The Last Marked Step}
 
 For a last marked triple, hold fixed the earlier history, all other quartet insertions and the remaining contractions. If $p$ is the incoming momentum of the last $B[j]$, the internal triple has sum $p$. Denote its summed energies by $E$. The last $\Gamma$ divides by $E+b$ where $b\ge0$ is the energy of other surviving creators at that step. Once the remaining momenta are fixed, $b$ is independent of the three internal variables. The coefficient of this contraction, before its external leg factors, is
 \[
@@ -1859,7 +1859,7 @@ For a dressed limit $z$ and a section vector $v$ with lifts $v_k$,
 Here we use \eqref{eq:graph-sign} only at $\varepsilon=+1$. The equality follows from the form convergence in Section~\ref{sec:form-core}. Extend by the form core to see $z\in\Dom H_\circ$. On the linear span of these vectors the operator is symmetric, has the prescribed matrix elements and has a form core as domain by Theorem~\ref{thm:dress} for this sign. Its Friedrichs extension is therefore $H_\circ$.
 \end{proof}
 
-\subsection{Norm convergence of the Hamiltonian images}\label{sec:graph-limit}
+\subsection{Norm Convergence of the Hamiltonian Images}\label{sec:graph-limit}
 
 At fixed input the preceding proof gives convergence of the Hamiltonian images as well as boundedness. This stronger conclusion will enter the matrix $R^*R$ in \eqref{eq:plane-matrix}, where both entries of an inner product contain a Hamiltonian image.
 
@@ -1884,7 +1884,7 @@ For the expansion of $H_k z_k$ the following truncations have errors tending to 
 Thus for every tolerance we have a finite sum of the outer products just considered with convergent finite coefficients, up to that tolerance in norm. This proves section convergence of the images. Testing on fixed sections identifies their limit with $H_{\rm G}z$ by the form pairing in Theorem~\ref{thm:graph}.
 \end{proof}
 
-\subsection{Uniform control as the starting shell increases}\label{sec:moving}
+\subsection{Uniform Control as the Starting Shell Increases}\label{sec:moving}
 
 To pass from a bound for each label to density in the graph norm, we vary the starting shell. For the complete sharp cutoffs, write $T_{l,k}^+$ for the map in Section~\ref{sec:graph} with both lower indices equal to $l$. In the representation on $\cK$ the vectors defining $\cD_+$ are
 \[
@@ -1898,7 +1898,7 @@ We use a range argument. Let $a$ be a constant with $H_\circ+a\ge1$ and suppose 
 \end{equation}
 will be used only on vectors with at most a fixed polynomial in $l$ particles, so $H_l w$ fits in the section for large $l$. We first bound these functionals by $2^{l/2+o(l^{3/4})}$. Applying this bound at each stage of the dressing will improve it to $o(1)$. Finally we show that the number restriction permits testing against every bounded spectral cluster. In particular the proof does not require a uniform graph bound on the dressed cutoff eigenvectors.
 
-\subsubsection{Uniform graph estimate}
+\subsubsection{Uniform Graph Estimate}
 
 In the estimates below $p$ is any fixed positive integer and the constants may depend on $p$. Put
 \[
@@ -1970,7 +1970,7 @@ Finally, on any such low input $x$ (allowing four extra particles),
 Telescope the outer factors against the rotations. Before step $i$ the outer product has bounded norm and polynomial particle support below $2^i$ in momentum. Use \eqref{eq:almostunit} and the sizes of $Y,Z$ in \eqref{eq:gens} for a cost $C(1+i)^C2^{-i/2}$ per step. Apply this to $x=H_lw$. For fixed $l,w$, Lemma~\ref{lem:stronggraph} gives $\kappa_k H_kT_{l,k}^+w\to H_\circ D_lw$ in norm. Passing to this limit gives \eqref{eq:coarse}, including the bounded shift by Lemma~\ref{lem:outer} and the orthogonality of $u$.
 \end{proof}
 
-\subsection{Density of the shifted range}\label{sec:range}
+\subsection{Density of the Shifted Range}\label{sec:range}
 
 For expressions containing rotations let $\widehat\kappa_j$ denote $\kappa_j$ preceded by projection onto $\cS_j$. In this subsection a negligible error has norm $O_D(2^{-Dj})$ for every $D$, uniformly on the stated unit balls. We use $M=2^j$. Starting with at most $(1+j)^p$ particles, consider a product of $O(j)$ rotations or inverse rotations, operators of norm at most one preserving particle number, and a bounded number of Hamiltonians or free energies. Truncation at a larger polynomial in $j$ costs a negligible error, also with any fixed weight in particle number. Here the rotations have indices between $\lfloor j/2\rfloor$ and $j$ and the Hamiltonians have cutoff at most $j+1$. This follows from the series proof of Lemma~\ref{lem:graph}, replacing the threshold there by $(1+j)^{p+6}$. For total order $d$ reaching the threshold the bound is
 \[
@@ -2040,7 +2040,7 @@ For fixed $l,w$ we have
 by Lemma~\ref{lem:stronggraph} and the hypothesis on $u$. Sum the increments back to $l$ to obtain \eqref{eq:dualvanish}.
 \end{proof}
 
-\subsubsection{Completion of the proof on spectral subspaces}
+\subsubsection{Completion of the Proof on Spectral Subspaces}
 
 The polynomial particle threshold in Lemma~\ref{lem:dualvanish} suffices because Corollary~\ref{cor:polytrunc} controls the discarded part of a low-energy eigenvector even after multiplication by the cutoff energy.
 
@@ -2059,11 +2059,11 @@ by Lemma~\ref{lem:dualvanish}. Now $\xi+a\ge1$ and the eigenvectors span a dense
 It follows that $(H_\circ+a)\cD_+$ is dense. The inverse $(H_\circ+a)^{-1}$ is bounded from $\cK$ to $\Dom H_\circ$ with its graph norm. Applying it to the dense range proves that $\cD_+$ is an operator core. By Theorem~\ref{thm:graph}, $H_+$ acts as $H_\circ$ on $\cD_+^{\rm full}$, which contains this core. Thus both closures equal $H_\circ$. Returning to $H_{\rm G}$ by Theorem~\ref{thm:dress} and applying the unitary of Theorem~\ref{thm:main} proves the stated identities.
 \end{proof}
 
-\section{The sign and the starting shell in the periodic domain}\label{sec:domains}
+\section{The Sign and the Starting Shell in the Periodic Domain}\label{sec:domains}
 
 We now vary two features of the dressed domain separately. Changing the sign affects membership in the operator domain. Bounding the starting shell affects density in the graph norm. Both statements concern the same operator $H_\circ$ in the full periodic Hilbert space $\cK$. We retain the counterterms of Section~\ref{sec:cutoffs}.
 
-\subsection{The opposite sign of the residual pair}\label{sec:minusdomain}
+\subsection{The Opposite Sign of the Residual Pair}\label{sec:minusdomain}
 
 For the minus dressing, \eqref{eq:graph-sign} leaves twice the residual pair in the cutoff Hamiltonian image. We first show divergence of the norms of these images. A separate argument with the limiting form is needed to decide membership in the operator domain.
 
@@ -2122,11 +2122,11 @@ Indeed at cutoff $l$ this is the estimate in Corollary~\ref{cor:sign}. For each 
 If $z\ne0$, take $x$ equal to this pair image normalised to norm one. It belongs to $\cS_l$ for large $l$ by polynomial particle support. Since $\|z_l\|\to\|z\|$, \eqref{eq:minus-test} contradicts boundedness of $v\mapsto\bar q(v,z)$ in the Hilbert norm. This proves the intersection assertion. If the form restricted to $\cD_-$ were represented there by an operator, each column would be Hilbert bounded on the form core $\cD_-$. Form continuity would extend the bound to the whole form domain, contradicting the assertion just proved.
 \end{proof}
 
-\subsection{An obstruction for bounded starting indices}\label{sec:fixed}
+\subsection{An Obstruction for Bounded Starting Indices}\label{sec:fixed}
 
 Return to the plus sign and the sharp continuum shells of Section~\ref{sec:eo-def}. We now restrict the lower cutoff in the quartet product. For a fixed integer $b\ge0$ let $\cD_{+,b}$ be the span of all limiting plus vectors with $l_1\le b$, allowing \emph{arbitrary} $l_2$ and arbitrary finite-particle inputs of finite momentum support. Here $l_1$ is the starting index of the outer quartet product.
 
-\begin{theorem}[Bounded starting indices]\label{thm:fixed}
+\begin{theorem}[Bounded Starting Indices]\label{thm:fixed}
 Put
 \[
               \alpha=\frac{3\lambda^2 L^2}{1024\pi^3}.
@@ -2136,7 +2136,7 @@ For $\alpha<\sigma\le1$, the closure of $\cD_{+,b}$ in $\Dom (H_\circ+a)^\sigma$
 
 The proof uses coherent evaluations on finitely many modes. We choose a common zero of the truncation polynomials for a block of shells. A history contributing to the evaluation can shorten only a limited number of these polynomials, leaving at least one zero intact. The main analytic point is continuity of the evaluations after removal of the normalisation in \eqref{eq:dressing}.
 
-\subsubsection{Growth of the normalisation}
+\subsubsection{Growth of the Normalisation}
 
 Let $a_i=\|W_i\vacv\|^2$ as in Section~\ref{sec:eo-def}, and put
 \[
@@ -2163,7 +2163,7 @@ by Fourier orthogonality and the Laplace integral for the squared denominator. P
 \]
 Integrating gives $\log c_j=\alpha\log R+O(1)$, as claimed.
 
-\subsection{High modes in the dual of the operator domain}
+\subsection{High Modes in the Dual of the Operator Domain}
 
 Write $\|v\|_\sigma=\|(H_\circ+a)^\sigma v\|$. The range argument has the following consequence for arbitrary $v$ with $\|v\|_1\le1$. For $\|w\|\le1$ on at most $(1+j)^p$ particles in $\cF_j$, with any fixed $p$,
 \begin{equation}\label{eq:dualregular}
@@ -2203,7 +2203,7 @@ Set $V=\widetilde U_{j-1}\cdots\widetilde U_r$ with spectator identities and $x=
 Indeed $H_r$ now costs only a polynomial since $2^r$ is polynomial in $j$, and all the conjugation remainders together have the same property. Truncating $x$ at the enlarged polynomial costs a negligible error. Apply \eqref{eq:dualregular} at $j+1$ to this truncation. The finite-cutoff assertion follows directly by moving $H_{j+1}+a$ onto $v_{j+1}$.
 \end{proof}
 
-\subsection{Continuity of coherent evaluations}
+\subsection{Continuity of Coherent Evaluations}
 
 For a finite set of modes and complex numbers $\zeta_p$ on them, let $h_\zeta$ be the unnormalised coherent vector characterised by
 \[
@@ -2263,7 +2263,7 @@ Here $a_j$ is uniformly bounded. Choose the exponent of the polynomial particle 
 Telescope the adjoint inclusions, which are contractions, and use $\kappa_k z_k\to z$ to get $\|\kappa_j^*z-z_j\|\le 2^{-j+o(j)}$. Multiplying by $c_j$ still gives a vanishing error since $\alpha<\sigma\le1$. This proves \eqref{eq:bare-evaluation}.
 \end{proof}
 
-\subsubsection{Simultaneous zeros of the truncation polynomials}
+\subsubsection{Simultaneous Zeros of the Truncation Polynomials}
 
 \begin{proof}[Proof of Theorem~\ref{thm:fixed}]
 Take $i_0>\max(b,1)$ sufficiently large that every shell $i\ge i_0$ contains a pair $p_i,-p_i$ of distinct lattice momenta. Choose $d>i_0$ large. For any $t\in\C$ we construct a finite point $\zeta$ supported in $\Lambda_d$ with $\zeta_0=t$ and
@@ -2281,7 +2281,7 @@ In contrast take both starting indices equal to $l$ with $l^{3/4}>d$ and $l>d$. 
 For arbitrarily many distinct $t$ the functionals are linearly independent by polynomial interpolation. Their common kernel contains the indicated closure, proving infinite codimension. An essentially self-adjoint restriction of $H_\circ$ in $\cK$ would have closure $H_\circ$ by maximality of self-adjoint operators, contradicting the graph conclusion. For $\alpha<1$ the maps $H_\circ\pm i$ are isomorphisms from the graph domain onto $\cK$, so the closures of the shifted ranges of each such restriction have infinite codimension. If the restricted domain is dense, their orthogonal complements are the two deficiency spaces.
 \end{proof}
 
-\begin{remark}[Range of the evaluation argument]\label{rem:evalsharp}
+\begin{remark}[Range of the Evaluation Argument]\label{rem:evalsharp}
 The condition $\alpha<\sigma$ is sharp for continuity of the evaluations in \eqref{eq:bare-evaluation}. Indeed, for any fixed finite point $\zeta$, the right hand side on $D_l\vacv$ equals $c_l$ for all sufficiently large $l$, by the last-label argument above. On the other hand,
 \[
                  \|D_l\vacv\|\le C,\qquad \|D_l\vacv\|_1\le C2^l .
@@ -2292,11 +2292,11 @@ This proves a threshold for the evaluations alone. The core question for $\alpha
 \end{remark}
 
 \clearpage
-\section{The infinite-volume vacuum and the Wightman domain}\label{sec:infinite}
+\section{The Infinite-Volume Vacuum and the Wightman Domain}\label{sec:infinite}
 
 Assume $\mu>\mu_c(\lambda)$ in the convention of \cite{PW} throughout the rest of the paper. We first pass from the periodic vacuum to the infinite-volume law of Corollary~\ref{cor:infinite}. The time-zero representation of that law then gives the local fields and the core in Theorem~\ref{thm:wightman}.
 
-\subsection{Rectangular tori with a common mesh}\label{sec:rectangle}
+\subsection{Rectangular Tori with a Common Mesh}\label{sec:rectangle}
 
 Taking the vacuum limit in each box requires allowing the time period to grow arbitrarily fast relative to the spatial period. We use a common mesh in all three directions and obtain estimates uniform in the aspect ratio. This avoids a uniform lower bound on the periodic Hamiltonian gap. Take time and space periods $B,L$ dyadic integers tending to infinity, with $B\ge L$. We use $B$ here for the time period to reserve the notation of \cite{PW} for its auxiliary stochastic evolution. No bound on $B/L$ is needed.
 
@@ -2311,7 +2311,7 @@ We follow the restart argument of \cite[Section 4]{PW} and retain their numberin
 \]
 where the infinite-lattice constants use no periodic images. This is the image-sum estimate of \cite[Lemma B.3]{PW} applied only in the two spatial coordinates. In detail, the massive free lattice Green function is positive and bounded by $C e^{-c|x|}/(a+|x|)$. On the two-dimensional central box the omitted image distances are at least $L/2$ and their sum is bounded by $C e^{-c' L-c'|z|}$. Expand the cube, use local integrability of the squared free kernel uniformly in $a$ and bound the omitted tails by exponential decay. Polynomial factors of $L$ are absorbed in the exponential.
 
-\emph{Restart on the infinite lattice.}
+\emph{Restart on the Infinite Lattice.}
 We use the rectangular variant of the restart argument \cite[Theorem 1.4(ii), Proposition 4.6]{PW}. For each fixed stochastic time $T\ge1$ and fixed compact smooth $f$, writing $F_a=e^{i\langle f,\varphi\rangle_a}$ and $\widehat P_T^{a,\mu'}$ for the infinite lattice transition,
 \begin{equation}\label{eq:restart}
     \left|\nu^a_{B,L}(\widehat P_T^{a,\mu'} F_a)-\nu^a_{B,L}(F_a)\right|
@@ -2321,7 +2321,7 @@ uniformly in small $a$ and $B\ge L$. This is the only place requiring a change t
 
 Run the stationary diffusion on the rectangular torus for time $1+T$ with the periodic lift of the noise on the fundamental rectangle. At time one restart the infinite lattice equation from the periodic lift of the field using the same noise in the central cube of side $L$. The periodic lift belongs to the lattice state space at fixed mesh. In the notation of \cite[Section 4.2]{PW} this is a restart pair of type (B). The two equations have identical mass and infinite-lattice subtraction, noise on the central cube, and initial values at the restart. The localised difference equation (4.16), the annular source (4.24) and the decompositions (4.17)--(4.20) are unchanged. The trees used inside the central cube in these equations are the \emph{infinite-lattice} trees.
 
-\emph{Bounds uniform in the time period.}
+\emph{Bounds Uniform in the Time Period.}
 The only global torus estimate needed for the interior bound (4.21) in Lemma 4.7 of \cite{PW} is the crude bound (4.22). In the combined model of \cite{PW} (4.10) keep the infinite-lattice part and replace the torus part by
 \[
       a^{1/2+\bar\kappa}\!
@@ -2342,12 +2342,12 @@ The first inequality follows by bounding each neighbour by $M/w$ there. The seco
 $C K_{\sigma,t}\langle x\rangle^\varsigma((v-\sigma)^{-1/2}+a^{-1/2-\bar\kappa})$.
 Before the restart the common extended field is this same rectangular field. For $\sigma\le1/2$, its value at time one supplies the initial crude bound for the infinite process by \cite[Lemma C.4]{PW}. Thus the hypotheses of their Proposition C.22 on the two interior regions are exactly those used in Lemma 4.7. This gives (4.21) on the same regions with the combined model just described.
 
-\emph{Propagation over a fixed time interval.}
+\emph{Propagation over a Fixed Time Interval.}
 Take equal steps of length $h=T/m\le1/2$ on $[1,1+T]$, for an integer $m$ sufficiently large. Require the combined model to be below the small threshold of \cite[Proposition 4.8]{PW} on each step and bounded by a fixed constant on each pair of consecutive steps and on the first interval starting at $1/2$ (on that interval allow a larger constant). By (4.11) with $p\theta>2$ and a union bound, the failure probability on the single and double steps is at most $C_{p,T} h^{p\theta-1}\varsigma^{-5p/2}$. Once $h$ and $\varsigma$ are fixed, increase the constant on the first interval to make its failure probability arbitrarily small. These bounds are uniform in the spacings and periods. The weight and step parameters of Appendix A of \cite{PW} can be chosen as there, decreasing the weight exponent with $h$ if needed. Specifically for fixed $T$ and fixed drift of the exponential rate $\gamma/T$, take $\varsigma=c/\log(1/h)$ with $c$ small. Then $\varsigma\log(T/(\gamma h))\le1$ as required in (A.5), (A.6) holds for sufficiently small $h$, and the power of $1/\varsigma$ in (4.11) is only logarithmic in the step size.
 
 On this event Propositions 4.8 and 4.9 of \cite{PW} apply because their proofs use (4.21), the localised equation and the infinite-lattice estimates only. Apply (4.28) there, starting the remainders for the source on the preceding step, at $1/2$ on the first. The two source integrals are bounded by $C_{h,T} e^{-\gamma L/8}$ by (4.25); the endpoint singularity has exponent $-1/4+\kappa>-1$. The weighted difference starts from zero. Iterating the finite number of steps gives a bound $C_{h,T,f} e^{-c L}$ on the local pairing, since the fixed test has bounded support. The characteristic functions differ by at most two off the event. Sending $L\to\infty$ and then the failure probability to zero proves \eqref{eq:restart}. All these fixed-time bounds are locally uniform in the mass.
 
-\emph{Passage to equilibrium and comparison with the cube.}
+\emph{Passage to Equilibrium and Comparison with the Cube.}
 By \cite[Proposition 1.5, (1.14)]{PW}, the infinite transition at time $T$ from arbitrary initial data is close on $F_a$ to its infinite-lattice equilibrium, uniformly in small mesh, with error tending to zero as $T\to\infty$. The estimate is uniform for $\mu'$ in a compact interval about $\mu$ inside the stated regime. Indeed in their Theorem 1.2 take the lower comparison mass strictly below this interval and above $\mu_c$, using Griffiths monotonicity, and their Theorems 1.3 and 1.4 are locally uniform in the mass. Apply the same comparison to a cubic torus of period $L$ at the same $\mu'$. The two expectations therefore differ by $o(1)$ in the limit, taking $T$ large after the fixed-time comparison.
 
 On this cube we may return from $\mu'$ to $\mu$. The derivative of a bounded phase expectation with respect to the mass has absolute value at most $\frac12\sqrt{\operatorname{Var}(\int \varphi^2)}\lesssim L^{3/2}$. Indeed the Lebowitz inequality bounds the variance by $2L^3\|S\|_2^2$ for the two-point kernel $S$. For completeness, let $\varphi'$ be an independent copy, and let $s=(\varphi+\varphi')/\sqrt2$, $d=(\varphi-\varphi')/\sqrt2$. The magnitudes of $s$ and $d$ are positively associated in the order increasing in the first family and decreasing in the second. To see this, sum first over signs. In each family this produces the ferromagnetic Ising partition function with couplings $J_{ij}r_i r_j$ for magnitudes $r_i$. Its logarithm has nonnegative mixed derivatives in distinct $r_i$ by the Griffiths inequalities for expectations of spin products and their covariances. Reversing both coordinates preserves their sign. The factor between families has logarithm $-\frac{3\lambda}{4}\int s^2 d^2$, which gives the correct mixed sign after reversing one family. The FKG lattice condition now proves the assertion. Thus
@@ -2358,7 +2358,7 @@ On this cube we may return from $\mu'$ to $\mu$. The derivative of a bounded pha
 The infrared bound from Section~\ref{sec:vac} and uniform susceptibility at the lower comparison mass give $\widehat S(p)\lesssim (1+|p|^2)^{-1}$ throughout the zone. Plancherel gives $\|S\|_2\lesssim1$ since the integral of $(1+|p|^2)^{-2}$ in dimension three is finite. The mass change costs $O(L^{3/2}e^{-cL})$. Now \cite[Theorem 1.1]{PW} gives the asserted limit.
 \end{proof}
 
-\subsection{Convergence of the vacuum representation}\label{sec:cyclic}
+\subsection{Convergence of the Vacuum Representation}\label{sec:cyclic}
 
 \begin{proof}[Proof of Corollary~\ref{cor:infinite}]
 By the fixed-period result, for each $L$ one can take $B$ large enough to approximate any finite list of ground-state heat words by the time-circle expectations. Then choose a common cubic spacing sufficiently small to approximate the latter by \eqref{eq:eucl}, also requiring $a\to0$. Lemma~\ref{lem:rectangle} gives the infinite-volume bulk law along this diagonal. The increment bound \eqref{eq:rowinc} for the cubic lattice recovers the rows by first using smooth time averages of fixed width and then decreasing the width. Thus all heat word pairings converge to the PW ones.
@@ -2366,7 +2366,7 @@ By the fixed-period result, for each $L$ one can take $B$ large enough to approx
 To pass to real time, use the dense span of positive-time phase words on the OS side. Their torus Gram matrices converge by what was just proved. Between any two such vectors the matrix elements of $e^{-t(H_{\rm G}-E_{\rm G})}$ converge for $t\ge0$. Polynomials in $e^{-x}$ are dense in the continuous functions on the one-point compactification of $[0,\infty)$. The limiting positive spectral measures have full mass at finite energies by convergence at $t=0$. Thus by truncation and polarisation the matrix elements converge for all bounded continuous functions. Applying this also to the modulus squared gives convergence of the squared distances to any approximating heat word vector. Approximate successive vectors in a product by this dense span. The row multipliers preserve the span and each factor is uniformly bounded. This yields convergence including arbitrary real-time words. The map on cyclic completions sending each word to its OS counterpart is unitary by the Gram identity, with the desired action on fields and dynamics.
 \end{proof}
 
-\subsection{Time-zero fields and local algebras}\label{sec:local-fields}
+\subsection{Time-Zero Fields and Local Algebras}\label{sec:local-fields}
 
 The cyclic unitary identifies the generators of the one-parameter groups of coordinate phases, with their spectral projections. It also takes the generator of time translations to the OS generator. Denote this infinite-volume unitary by $V_\infty$ and the two generators of time translations by $H_{\rm dir}$ and $H_{\rm OS}$ with minimum zero. In particular
 \[
@@ -2383,14 +2383,14 @@ Indeed the estimate for the OS multiplier by $C\|g_s\|_2\|(1+H_{\rm OS})^{1/2}\c
        V_\infty\,\mathcal M_{\rm dir}(O)\,V_\infty^*
                                  =\mathcal M_{\rm OS}(O).
 \]
-Here $\mathcal M_{\rm dir}$ is generated by the fields of the limiting vacuum representation. This statement makes no assertion about convergence in operator norm of a cutoff net of local algebras.
+Here $\mathcal M_{\rm dir}$ is generated by the fields of the limiting vacuum representation. By \cite[Theorem~1.1]{local} and this unitary identification, both double-cone algebras are factors of type $\mathrm{III}_1$. This statement makes no assertion about convergence in operator norm of a cutoff net of local algebras.
 
-\subsection{Essential self-adjointness on the Wightman domain}\label{sec:wightman}
+\subsection{Essential Self-Adjointness on the Wightman Domain}\label{sec:wightman}
 
 \begin{proof}[Proof of Theorem~\ref{thm:wightman}]
 We work in either representation. First we identify the action of the generator. We then use time smearing as in \cite[Section 5]{local} to obtain a core in the closed span of the polynomial vectors. The time-zero fields will show that this span is the entire Hilbert space.
 
-\emph{The action on polynomial vectors.}
+\emph{The Action on Polynomial Vectors.}
 Set $N=1+H$, $\cD_\infty=\bigcap_{k\ge1}\Dom N^k$ and $U(s)=e^{isH}$. From Section~\ref{sec:local-fields} we have
 \[
  \|A(g)v\|\le C\left(\int_\R\|g_t\|_{L^2(\R^2)}\,\dd t\right)
@@ -2405,7 +2405,7 @@ For $v\in\cD_\infty$ the right hand side is smooth in $s$ in Hilbert norm. Indee
 \]
 Here $\frac{\dd}{\dd s}\tau_sg|_{s=0}=-\partial_tg$ and $\frac{\dd}{\dd s}U(s)|_{s=0}=iH$ on $\Dom H$, giving the factor $i$ in \eqref{eq:wightman-action}. Since $\Omega\in\cD_\infty$, induction gives $\cD_{\rm W}\subset\cD_\infty$. The case $k=1$ applied successively to the factors gives \eqref{eq:wightman-action}. In particular the rule is independent of all linear relations among the products, being the restriction of $H$. It preserves $\cD_{\rm W}$, so $H_{\rm W}^m=H^m|_{\cD_{\rm W}}$. The intertwining of the smeared fields on $\cD_\infty$ and of the vacua now gives $V_\infty\cD_{\rm W}^{\rm dir}=\cD_{\rm W}^{\rm OS}$.
 
-\emph{Approximation in graph norm.}
+\emph{Approximation in Graph Norm.}
 Let $\mathcal K_{\rm W}$ be the Hilbert closure of $\cD_{\rm W}$ and $P$ its orthogonal projection. Covariance and vacuum invariance give $U(s)\cD_{\rm W}=\cD_{\rm W}$ for every $s\in\R$. Thus $P$ commutes with $U(s)$ and with the spectral projections of $H$. For each $m\ge1$ we claim
 \begin{equation}\label{eq:wightman-graph}
     \overline{\cD_{\rm W}}^{\,\|N^m\cdot\|}
@@ -2418,7 +2418,7 @@ For $\eta\in C_c^\infty(\R)$ set $B_\eta=\int_\R\eta(s)U(s)\,\dd s$ as a strong 
 \]
 This proves the claim since $\|N^m\cdot\|$ dominates the Hilbert norm.
 
-\emph{Totality from the time-zero representation.}
+\emph{Totality from the Time-Zero Representation.}
 For a real $f\in C_c^\infty(\R^2)$ the energy bound and strong continuity give, for $w\in\cD_{\rm W}$,
 \[
  A(\eta_\epsilon\otimes f)w
@@ -2443,13 +2443,13 @@ Taking $s\downarrow0$ and then $R\to\infty$ gives convergence in the multiplier 
 Now $P\Omega=\Omega$ and $P$ commutes with both the coordinate phases and the heat semigroup. It fixes every vacuum word in the cyclic construction of Corollary~\ref{cor:infinite}. Hence $P=1$. Equation~\eqref{eq:wightman-graph} gives the asserted core for every $H^m$, since $\|N^m\cdot\|$ is equivalent to the graph norm of $H^m$ by the spectral theorem. The equality of the closures under $V_\infty$ follows from the intertwining of the generators.
 \end{proof}
 
-\section{The dressed core in infinite volume}\label{sec:plane}
+\section{The Dressed Core in Infinite Volume}\label{sec:plane}
 
 The Wightman core in Theorem~\ref{thm:wightman} is defined by applying spacetime fields to the vacuum. We now construct the core of Theorem~\ref{thm:plane} from the periodic Glimm vectors. The finite matrices select both the vacuum and the coefficients of its excitations. We use the limiting row law only to identify the resulting operator. Section~\ref{sec:unprepared} shows why the dependence of the inputs on the spatial volume matters.
 
 As in Corollary~\ref{cor:infinite}, we take the limits in the order $k\to\infty$ at fixed $L$, then $L\to\infty$ through dyadic periods. Write $\lim_{L,k}$ for this iterated limit. The construction of Theorem~\ref{thm:plane} uses the cancelling sign and includes $t_0$. We restore $L$ in subscripts when necessary.
 
-\subsection{Plane labels and the finite matrix prescription}\label{sec:plane-input}
+\subsection{Plane Labels and the Finite Matrix Prescription}\label{sec:plane-input}
 
 Take real nonnegative $h_1,h_2,\ldots\in C_c^\infty(\R^2)$, linearly independent, with dense real span in $L^2(\R^2)$. For example, take a countable total family of translates and dilates of a nonnegative mollifier and discard dependent members successively. Let $F_{\rm f}$ and $\phi_{\rm f}$ be the free Hamiltonian and time-zero field on the plane, of mass one. Use the plane inputs
 \begin{equation}\label{eq:plane-input}
@@ -2489,7 +2489,7 @@ The plane inner product and energy pairing on the input labels are
 \end{equation}
 Write $\mathcal H_{\rm Gl}$ for the completion in $g$ after quotient, and $\mathcal G w_P$ for the label vector there. The intended operator $H_{\rm Gl,0}$ acts on their span by the columns of $q$. The subscript $0$ denotes the initial domain. We will prove existence of these columns as Hilbert vectors, as well as essential self-adjointness.
 
-\subsection{The Ritz vacuum and the residual at fixed volume}\label{sec:ritz}
+\subsection{The Ritz Vacuum and the Residual at Fixed Volume}\label{sec:ritz}
 
 The normal equations in \eqref{eq:plane-matrix} compare Hamiltonian images. Lemma~\ref{lem:stronggraph} supplies the convergence of these images on every fixed finite list. The periodic core theorem then permits us to increase the trial space.
 
@@ -2510,7 +2510,7 @@ The bottom eigenvalue of $H_k$ is a lower bound for the Ritz energy. Its limit i
 For any $\epsilon>0$ there is a fixed finite combination $z$ of plus vectors with equal starting indices and inputs below their starting momenta such that $\|(1+K_L)z-f_L(P)\|<\epsilon$ by Theorem~\ref{thm:esa}. Its representatives belong to the trial spaces eventually. Lemma~\ref{lem:stronggraph} shows that its residual converges in norm to that of $z$. Hence the upper limit of the minimum residual is at most $\epsilon$, proving the first assertion. On the entire cutoff space $1+K_{L,k}\ge1/2$ eventually by the energy convergence just proved. Its inverse preserves section convergence by Theorem~\ref{thm:spectrum}, extending $1/(1+x)$ boundedly below $-1/2$ and using convergence of the scalar shifts. Applying this to the residual proves the result for the first entry. Subtraction gives the second.
 \end{proof}
 
-\subsection{The limiting operator and its identification}\label{sec:identification}
+\subsection{The Limiting Operator and Its Identification}\label{sec:identification}
 
 \begin{lemma}\label{lem:plane-source}
 Write $X$ for the infinite-volume time-zero field and $\pi$ for its law. The source polynomials $P(X)=P(X(h_1),\ldots,X(h_d))$ are total in $L^2(\pi)$ and have no nonzero polynomial relation. Inner products of the $f_L(P)$ with bounded continuous functions of $K_L$ and coordinate phases inserted converge to the corresponding inner products of the $P(X)$ in the infinite-volume vacuum representation.
@@ -2538,7 +2538,7 @@ with the bounded bottom block, where $D_a(p)\asymp1+|p|$ and the integral is the
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:plane}]
-Use the infinite-volume cyclic representation from Corollary~\ref{cor:infinite} for the comparison, writing $K=H_{\rm dir}$, $R_\infty=(1+K)^{-1}$, and $p=P(X)\Omega_{\rm dir}$ in multiplier notation. Lemmas~\ref{lem:plane-residual} and \ref{lem:plane-source} give the limiting Gram matrix of the two entries $(G_{L,k}w_P,B_{L,k}w_P)$, including mixed entries between different labels. It is precisely the Gram matrix of
+Use the infinite-volume cyclic representation from Corollary~\ref{cor:infinite} for the comparison, writing $K=H_{\rm dir}$, $R_\infty=(1+K)^{-1}$, and $p=P(X)\Omega_{\rm dir}$ in multiplier notation. Lemmata~\ref{lem:plane-residual} and \ref{lem:plane-source} give the limiting Gram matrix of the two entries $(G_{L,k}w_P,B_{L,k}w_P)$, including mixed entries between different labels. It is precisely the Gram matrix of
 \begin{equation}\label{eq:plane-id}
                        \big(R_\infty p,(1-R_\infty)p\big) .
 \end{equation}
@@ -2557,7 +2557,7 @@ Since $R_\infty$ maps Hilbert norm continuously onto the graph domain of $K$ wit
 In particular the cofinal trial lists and the choice of a common phase drop out of all the limiting pairings. The result is also unchanged by a different bounded approximation to the coordinates satisfying the two bounds on $b_L$ used above. The shift one in the prescription can be replaced throughout by any fixed positive shift with the same core conclusion. The construction is relative to the interacting vacuum selected by the Ritz problem. Its dependence on the input beyond the ultraviolet shell recursion is specified by \eqref{eq:plane-matrix}.
 \end{proof}
 
-\subsubsection{Coefficients independent of the ultraviolet cutoff}\label{sec:frozen}
+\subsubsection{Coefficients Independent of the Ultraviolet Cutoff}\label{sec:frozen}
 
 \begin{corollary}\label{cor:frozen}
 For each $L$ one can choose a single finite list of labels and linear coefficients in the plane input, independent of the final shell $k$, giving the same limiting graph pairings as Theorem~\ref{thm:plane}. In particular one can take the thermodynamic limit of finite sums of the actual periodic dressed vectors of Theorem~\ref{thm:esa}.
@@ -2581,7 +2581,7 @@ After adjustment by a common phase, $\|\psi_n-\Omega_L\|\le\sqrt{2(e_n-E)/\delta
 This bounds both graph errors relative to the pair in Lemma~\ref{lem:plane-residual}, since $(1+K_L)^{-1}$ and $K_L(1+K_L)^{-1}$ are contractions. Every fixed polynomial is covered eventually by linearity. Using these coefficients on the original cutoff columns and taking $k\to\infty$ gives exactly the finite combination and its image by Lemma~\ref{lem:stronggraph}. The estimate just proved yields the same thermodynamic limits. This alternative uses limiting matrix entries at each volume, while \eqref{eq:plane-matrix} uses finite-cutoff entries throughout.
 \end{proof}
 
-\subsection{Single dressings with bounded bare inputs}\label{sec:unprepared}
+\subsection{Single Dressings with Bounded Bare Inputs}\label{sec:unprepared}
 
 In Corollary~\ref{cor:frozen} the coefficients can be held fixed as the ultraviolet cutoff is removed. The size and content of the list of columns may still change with $L$. We now ask whether a single dressing with bounded bare inputs can give a vector in the same vacuum representation. Replacing momentum sums by plane integrals with constant coupling already presents a problem at one shell. The four-creation kernel has a factor $\delta(p_1+\cdots+p_4)$ multiplying a nonzero density on the momentum-conservation surface. A nonzero distribution supported on this null set cannot be an $L^2$ tensor. In particular the individual $W_i$ cannot act on the plane Fock vacuum as four-particle creation operators. This observation alone does not address the normalised vectors obtained by taking the ultraviolet limit first.
 
@@ -2595,7 +2595,7 @@ Consequently these vectors have no strong limit of norm one in the cyclic thermo
 
 We prove this by a bound on the number of particles at bounded momenta, followed by separation with a spatial average of a bounded coordinate phase. The estimate allows arbitrarily many particles at high momenta.
 
-\subsubsection{Quartet bounds uniform in the area}\label{sec:area}
+\subsubsection{Quartet Bounds Uniform in the Area}\label{sec:area}
 
 Write $B=\log_2(2+L)$, $L\ge1$. In the proof of Theorem~\ref{thm:escape}, constants may depend on $n_0,R_0,\lambda,\mu$. The estimates are uniform in the starting indices. In the absolute upper bounds these indices only restrict the lists of allowed factors and histories. For the lower bounds we take products over the active factors only. The particle degree bound in Lemma~\ref{lem:outer} is uniform in $L$, whereas its norm bound was only for fixed volume. We change the scalar normalisation, which will drop out on taking unit vectors. For a quartet $W_i$ put
 \[
@@ -2643,7 +2643,7 @@ For $q>0$ the cost including the slot choices is therefore bounded by
 When $b_0=0$ the sum of the errors, including the $O((1+i)^3)$ choices of $n,n',t$, is $O(2^{-ci})\|z\|^2$ by the choice of $C_0$. For $b_0>0$ sum first up to $4b_0$ and then use geometric decay. This proves the two assertions.
 \end{proof}
 
-\subsubsection{Normalisation and low momentum occupation}
+\subsubsection{Normalisation and Low Momentum Occupation}
 
 \begin{lemma}\label{lem:area-norm}
 For large $L$ and all sufficiently large $k$ at that volume,
@@ -2685,11 +2685,11 @@ where the primes denote the fully restricted, normalised high factors. The secon
 Finally consider $d\ge B^{14}$. If $k\le d+1$ the total particle support suffices. Otherwise discard all histories with $s\ge d$ by \eqref{eq:area-sum}. In the remaining ones the inner term lies below $2^d$ and all factors at $i\ge d$ have full degree. For $i\ge2d$ remove the part with a leg below $2^d$, using the same differentiation argument with the factor $C L(1+i)^C 2^{(d-i)/2}$. The original divisors are kept and the restricted norm ratios are at most one. The error before division by $\|Z_{L,k}\|$ is at most $\exp(CB^3-cd)$. The retained low particles can come only from the inner term or the factors $i<2d$, giving a count bounded by $C(1+d)^2$. Dividing by the lower bound just proved gives \eqref{eq:area-number}.
 \end{proof}
 
-\subsection{Separation of single dressings from the vacuum sector}\label{sec:separation}
+\subsection{Separation of Single Dressings from the Vacuum Sector}\label{sec:separation}
 
 The preceding estimates control spatial averages in a single dressed state. To distinguish this limit from the physical vacuum we first exhibit a time-zero observable with different free and interacting expectations.
 
-\subsubsection{A non-Gaussian time-zero observable}\label{sec:row-four}
+\subsubsection{A Non-Gaussian Time-Zero Observable}\label{sec:row-four}
 
 We adapt the fourth cumulant argument of \cite[Section 5.4]{GH} to a test supported on a time slice, using the stochastic estimates for the precise lattice convention of \cite{PW}.
 
@@ -2745,7 +2745,7 @@ All terms are nonnegative. Take $p_1,p_2,p_3$ in a small ball of radius $\delta 
 Take the continuum and infinite-volume limits for each fixed $M$, and then choose $M$ large in \eqref{eq:row-cumulant}. The fourth cumulant is strictly negative. Some real multiple of $h_M$ therefore has the asserted characteristic function inequality.
 \end{proof}
 
-\subsubsection{Spatial averages of coordinate phases}
+\subsubsection{Spatial Averages of Coordinate Phases}
 
 \begin{proof}[Proof of Theorem~\ref{thm:escape}]
 For fixed $L$ the scalar relating $Z_{L,k}$ to the original cutoff vector has a finite positive limit. Thus Lemma~\ref{lem:area-norm} and Theorem~\ref{thm:dress} give a nonzero limiting vector and convergence of the normalised representatives. Let $h$ be a real compact smooth spatial test. Write $h_x$ for its translate by $x$ after periodisation. Define the average
@@ -2789,7 +2789,7 @@ For a finite list of translations $x_1,\ldots,x_n$, set $W_L(x)=e^{i\phi_L(h_x)}
 The same estimate holds on every fixed linear combination $v_L$ of time-zero phases on $\Omega_L$ by commutation. Equations \eqref{eq:freeavg} and $s\ne s_0$ now give $\langle v_L,u_L\rangle\to0$ by moving $M_L$ across the pairing. In the infinite-volume representation the row phase span is total by \cite[Sections 1 and 5]{local}. Approximate the limit of any fixed vacuum word by such a combination. The squared approximation errors converge by Corollary~\ref{cor:infinite}, so the conclusion holds for the original word. Unit norm precludes strong convergence to zero.
 \end{proof}
 
-\subsection{Nonclosability of the infinite-volume dressing}\label{sec:nonclosable}
+\subsection{Nonclosability of the Infinite-Volume Dressing}\label{sec:nonclosable}
 
 \begin{proof}[Proof of Theorem~\ref{thm:nonclosable}]
 Let $\gamma_{\rm f}$ and $\pi$ be the free and interacting time-zero laws on the same space of distributions on $\R^2$, equipped with the $\sigma$-field generated by the evaluations $X(h)$. The free law has covariance $(2\sqrt{1-\Delta})^{-1}$. In the two row representations the vacua are the constant function one. The input definition \eqref{eq:plane-input} and Theorem~\ref{thm:plane} give
@@ -2800,7 +2800,7 @@ Let $\gamma_{\rm f}$ and $\pi$ be the free and interacting time-zero laws on the
 \end{equation}
 The same polynomial occurs in both components. To approximate two functions independently with such pairs, we first separate the two measures and then prove polynomial density for their sum.
 
-\emph{Mutual singularity of the row laws.}
+\emph{Mutual Singularity of the Row Laws.}
 Choose the real test $h$ of Lemma~\ref{lem:row-four}. For $x\in\R^2$ set $W_x=\exp(iX(h(\cdot-x)))$. Its two means are $s_0$ under $\gamma_{\rm f}$ and $s\ne s_0$ under $\pi$. For either law $\nu$ with mean $s_\nu$, translation invariance and clustering give
 \[
    \E_\nu\big[(W_x-s_\nu)\overline{(W_y-s_\nu)}\big]
@@ -2815,7 +2815,7 @@ For each $n$ choose $n$ points $x_{n,j}$ so far apart that every off-diagonal co
 \]
 Along $n=2^k$ the squared errors are summable in expectation. Hence the event $A=\{\lim_k M_{2^k}=s\}$ has $\pi(A)=1$ and $\gamma_{\rm f}(A)=0$.
 
-\emph{Simultaneous polynomial approximation.}
+\emph{Simultaneous Polynomial Approximation.}
 Put $\nu_*=\gamma_{\rm f}+\pi$. We need density for this sum measure. For any real linear combination $Y$ of finitely many $X(h_j)$ from Section~\ref{sec:plane-input}, the pairing bound in Lemma~\ref{lem:plane-source}, the free Gaussian moments and the triangle inequality give $\|Y\|_{L^{2r}(\nu_*)}\le C_Y\sqrt r$. The Taylor remainder for $e^{iY}$ after degree $r-1$ has $L^2(\nu_*)$ norm at most $(C_Y\sqrt r)^r/r!$, which tends to zero. Thus the polynomial closure contains these phases. The row covariance estimates for both laws give
 \[
                  \|X(f)\|_{L^2(\nu_*)}\le C\|f\|_{L^2(\R^2)}
@@ -2824,7 +2824,7 @@ for real compact smooth $f$. Since the $h_j$ have dense real span, the closure c
 
 The map $f\mapsto(f,f)$ from $L^2(\nu_*)$ to $L^2(\gamma_{\rm f})\oplus L^2(\pi)$ is an isometry. It is onto because any pair $(f_0,f_1)$ has a representative equal to $f_0$ on $A^c$ and $f_1$ on $A$. Consequently the pairs in \eqref{eq:diagonal-labels} are dense in the direct sum.
 
-\emph{Passage to the two graph norms.}
+\emph{Passage to the Two Graph Norms.}
 For either nonnegative Hamiltonian $K$, the spectral theorem gives
 \[
    \|v\|^2+\|Kv\|^2\le\|(1+K)v\|^2\le 2(\|v\|^2+\|Kv\|^2).
@@ -2850,7 +2850,7 @@ Theorem~\ref{thm:nonclosable} concerns the map from the free input space. The un
 \bibitem{G} J. Glimm. \href{https://doi.org/10.1007/BF01654131}{Boson fields with the $:\!\Phi^4\!:$ interaction in three dimensions}. Commun. Math. Phys. \textbf{10} (1968), 1--47.
 \bibitem{EO} J.-P. Eckmann and K. Osterwalder. \href{https://doi.org/10.5169/seals-114317}{On the uniqueness of the Hamiltonian and of the representation of the CCR for the quartic boson interaction in three dimensions}. Helv. Phys. Acta \textbf{44} (1971), 884--909.
 \bibitem{BG} N. Barashkov and T. S. Gunaratnam. \href{https://arxiv.org/abs/2506.21466v2}{The Markov property for $\varphi^4_3$ on the cylinder}. arXiv:2506.21466v2 (2025).
-\bibitem{local} \emph{Factoriality of Double-Cone Algebras in the $\Phi^4_3$ Model}. Sections 1, 2, 4 and 5 of the local research draft \texttt{Phi43\_Factoriality.tex}.
+\bibitem{local} \emph{Type $\mathrm{III}_1$ Double-Cone Algebras in the $\Phi^4_3$ Model}. Sections 1, 2 and 4--6 of the local research draft \texttt{Phi43\_Factoriality.tex}.
 \bibitem{PW} J. Peroni and H. Weber. \href{https://arxiv.org/abs/2612.37339v2}{Ergodicity of the infinite-volume $\Phi^4_3$ dynamics up to the critical temperature}. arXiv:2612.37339v2 (2026).
 \bibitem{Lehec} J. Lehec. \href{https://arxiv.org/abs/1006.3028}{Representation formula for the entropy and functional inequalities}. Ann. Inst. H. Poincar\'e Probab. Stat. \textbf{49} (2013), 885--899.
 \bibitem{BGu} N. Barashkov and M. Gubinelli. \href{https://arxiv.org/abs/1805.10814}{A variational method for $\Phi^4_3$}. Duke Math. J. \textbf{169} (2020), 3339--3415.
